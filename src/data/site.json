@@ -1,0 +1,331 @@
+{
+  "name": "Akinmusere Ayomide",
+  "shortName": "Ayomide",
+  "monogram": "AA",
+  "title": "Akinmusere Ayomide — Senior Graphic & Brand Identity Designer",
+  "roles": [
+    "Graphic Designer",
+    "Brand Identity Designer",
+    "Visual Designer",
+    "Creative Director"
+  ],
+  "location": "Ibadan, Nigeria",
+  "timezone": "Africa/Lagos",
+  "availability": "Available for Freelance & Full-time",
+  "experienceYears": "4+",
+  "email": "akinmusere2@gmail.com",
+  "whatsapp": "+234 800 000 0000",
+  "whatsappUrl": "https://wa.me/2348000000000?text=Hello%20Ayomide%2C%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20discuss%20a%20project.",
+  "behanceUrl": "https://www.behance.net/akinmusereayomide",
+  "linkedinUrl": "https://www.linkedin.com/in/akinmusere-ayomide-michael/",
+  "siteUrl": "https://akinmusereayomide.vercel.app",
+  "heroHeadline": "I build visual identities that people remember.",
+  "heroSubheadline": "Senior graphic & brand identity designer based in Ibadan, Nigeria — shaping timeless systems, editorial campaigns, and digital experiences with quiet precision.",
+  "aboutIntro": "Design is not decoration. It is the silent ambassador of every ambitious brand — shaping trust in the first half-second and loyalty over the next decade.",
+  "aboutStory": [
+    "Over the past 4+ years, I have partnered with founders, institutes, food brands, and digital ventures to turn raw ideas into cohesive, high-trust visual identities. Rooted in Ibadan, Nigeria and collaborating globally, my work bridges Swiss typographic discipline with modern cultural resonance.",
+    "Alongside brand craft, my background in IT Support and Full-Stack Development Internship gives me a rare creative edge: I design systems that are not only museum-worthy on Behance, but practical, scalable, and effortless to deploy across web, print, and social platforms.",
+    "Today, I blend classic craft — Adobe Illustrator, Photoshop, Figma, CorelDRAW, and After Effects — with modern AI-assisted creative workflows to explore bolder concepts faster, without ever losing human taste and intentionality."
+  ],
+  "designPhilosophy": "Strip away everything unnecessary until only conviction, hierarchy, and emotion remain. Every pixel, margin, serif curve, and pause in rhythm must earn its place.",
+  "careerGoal": "To lead brand identity and visual direction for forward-thinking agencies, studios, and product companies where craft drives measurable growth and lasting cultural impact.",
+  "stats": [
+    {
+      "value": 4,
+      "suffix": "+",
+      "label": "Years Experience",
+      "sublabel": "Graphic & Brand Design"
+    },
+    {
+      "value": 48,
+      "suffix": "+",
+      "label": "Projects Delivered",
+      "sublabel": "End-to-end visual systems"
+    },
+    {
+      "value": 26,
+      "suffix": "+",
+      "label": "Clients Served",
+      "sublabel": "Startups, institutes & retail"
+    },
+    {
+      "value": 15,
+      "suffix": "+",
+      "label": "Brand Concepts",
+      "sublabel": "Full identity worlds"
+    },
+    {
+      "value": 60,
+      "suffix": "+",
+      "label": "Social Campaigns",
+      "sublabel": "High-converting creative"
+    }
+  ],
+  "services": [
+    {
+      "id": "brand-identity",
+      "index": "01",
+      "title": "Brand Identity",
+      "description": "Complete visual ecosystems — from strategic positioning and logomarks to color architecture, typography rules, and deployment guidelines.",
+      "deliverables": ["Brand Strategy", "Visual Language", "Guidelines Book", "Asset Library"],
+      "timeline": "3–6 Weeks"
+    },
+    {
+      "id": "logo-design",
+      "index": "02",
+      "title": "Logo Design",
+      "description": "Distinctive, timeless marks engineered on geometric grids to command clarity at favicon scale and billboard presence alike.",
+      "deliverables": ["Primary & Secondary Marks", "Grid Construction", "Monograms", "Vector Exports"],
+      "timeline": "1–3 Weeks"
+    },
+    {
+      "id": "social-media-design",
+      "index": "03",
+      "title": "Social Media Design",
+      "description": "Editorial-grade carousels, launch kits, and modular content templates engineered to stop the scroll and unify brand voice across channels.",
+      "deliverables": ["Campaign Grids", "Story & Reel Covers", "Editable Templates", "Art Direction"],
+      "timeline": "Ongoing / Sprints"
+    },
+    {
+      "id": "print-design",
+      "index": "04",
+      "title": "Print Design",
+      "description": "Tactile print craft prepared for real paper stocks, blind embossing, and foil finishes — brochures, stationery, packaging, and signage.",
+      "deliverables": ["Packaging Dielines", "Stationery Suites", "Editorial Brochures", "Pre-Press Specs"],
+      "timeline": "1–4 Weeks"
+    },
+    {
+      "id": "marketing-campaigns",
+      "index": "05",
+      "title": "Marketing Campaigns",
+      "description": "High-impact visual campaigns uniting paid social ads, OOH billboards, launch teasers, and digital banners into a single narrative.",
+      "deliverables": ["Campaign Key Visuals", "Ad Variations", "OOH Posters", "Launch Rollout"],
+      "timeline": "2–4 Weeks"
+    },
+    {
+      "id": "creative-strategy",
+      "index": "06",
+      "title": "Creative Strategy",
+      "description": "Sharp positioning, competitive visual audits, and moodboard direction that align aesthetics with real audience psychology and business goals.",
+      "deliverables": ["Visual Audit", "Art Direction Decks", "Messaging Tone", "Moodboards"],
+      "timeline": "1–2 Weeks"
+    },
+    {
+      "id": "presentation-design",
+      "index": "07",
+      "title": "Presentation Design",
+      "description": "Boardroom-ready pitch decks, investor narratives, and keynote slides structured with effortless hierarchy and executive polish.",
+      "deliverables": ["Investor Pitch Decks", "Keynote Templates", "Data Visualization", "Master Slides"],
+      "timeline": "5–10 Days"
+    },
+    {
+      "id": "packaging-concepts",
+      "index": "08",
+      "title": "Packaging Concepts",
+      "description": "Shelf-commanding product packaging balancing tactile material choices, sustainable forms, and instant recognition.",
+      "deliverables": ["Structural Mockups", "Label Systems", "Retail Displays", "3D Renders"],
+      "timeline": "2–5 Weeks"
+    }
+  ],
+  "process": [
+    {
+      "step": "01",
+      "title": "Discover",
+      "tagline": "Listen before drawing a single line.",
+      "description": "Deep stakeholder interviews and discovery questionnaires unpack your business ambitions, audience friction, cultural context, and success metrics.",
+      "deliverables": ["Creative Brief", "Brand Pillars", "Project Roadmap"],
+      "duration": "Days 1–3"
+    },
+    {
+      "step": "02",
+      "title": "Research",
+      "tagline": "Map the competitive landscape to find white space.",
+      "description": "Category audits, visual benchmarking, and typographic trend analysis reveal how to separate your brand from predictable industry clichés.",
+      "deliverables": ["Competitive Audit", "Audience Persona Notes", "Visual Territory Map"],
+      "duration": "Days 4–6"
+    },
+    {
+      "step": "03",
+      "title": "Sketch",
+      "tagline": "Raw ideas move fastest on paper.",
+      "description": "Rapid analog ideation exploring dozens of mark metaphors, monogram structures, and layout rhythms before opening vector software.",
+      "deliverables": ["Thumbnails & Marks", "Grid Experiments", "Metaphor Matrix"],
+      "duration": "Days 7–10"
+    },
+    {
+      "step": "04",
+      "title": "Concept",
+      "tagline": "Distill into bold, defendable visual directions.",
+      "description": "The strongest directions are crafted into living identities — complete with typography pairings, color theory, and real-world mockup contexts.",
+      "deliverables": ["2–3 Concept Worlds", "Live Mockups", "Strategic Rationale"],
+      "duration": "Days 11–17"
+    },
+    {
+      "step": "05",
+      "title": "Iteration",
+      "tagline": "Sharpen every curve through collaborative critique.",
+      "description": "Structured feedback loops refine optical balance, contrast accessibility, spacing ratios, and cross-channel adaptability down to the millimeter.",
+      "deliverables": ["Optical Refinements", "Stress Tests", "Approved Direction"],
+      "duration": "Days 18–22"
+    },
+    {
+      "step": "06",
+      "title": "Execution",
+      "tagline": "Build the complete system across print and digital.",
+      "description": "Every touchpoint comes alive: stationery, packaging, social media kits, marketing posters, presentation decks, and interactive prototypes.",
+      "deliverables": ["Collateral Suite", "Social Templates", "Print-Ready Files"],
+      "duration": "Days 23–28"
+    },
+    {
+      "step": "07",
+      "title": "Delivery",
+      "tagline": "Hand over a system built to endure.",
+      "description": "Organized cloud handoff containing every vector, raster, font license link, color profile, and an intuitive Brand Guidelines handbook.",
+      "deliverables": ["Brand Book PDF", "Master Folder Tree", "Launch Support"],
+      "duration": "Days 29–30"
+    }
+  ],
+  "skills": [
+    { "name": "Brand Identity Systems", "level": 96, "note": "Strategy, logomarks & guidelines" },
+    { "name": "Typography & Hierarchy", "level": 94, "note": "Editorial pairing & grid craft" },
+    { "name": "Layout & Art Direction", "level": 93, "note": "Swiss rhythm & spatial balance" },
+    { "name": "Digital & Social Design", "level": 95, "note": "Campaigns, carousels & UI visuals" },
+    { "name": "Print & Packaging Design", "level": 89, "note": "Pre-press, foil, dielines & paper" },
+    { "name": "Illustration & Iconography", "level": 84, "note": "Geometric & vector marks" },
+    { "name": "Creative Direction", "level": 91, "note": "Concept to cross-media rollout" }
+  ],
+  "software": [
+    { "name": "Adobe Illustrator", "category": "Vector & Marks", "level": 96, "shortCode": "Ai", "note": "Primary identity & grid engine" },
+    { "name": "Adobe Photoshop", "category": "Mockups & Imaging", "level": 95, "shortCode": "Ps", "note": "Retouching, compositing & scenes" },
+    { "name": "Figma", "category": "Systems & UI", "level": 90, "shortCode": "Fg", "note": "Collaborative decks & design systems" },
+    { "name": "CorelDRAW", "category": "Print & Signage", "level": 88, "shortCode": "Cd", "note": "Large-format & local print production" },
+    { "name": "Canva", "category": "Client Templates", "level": 94, "shortCode": "Cv", "note": "Scalable editable brand kits" },
+    { "name": "Adobe After Effects", "category": "Motion Basics", "level": 72, "shortCode": "Ae", "note": "Logo reveals & social loops" },
+    { "name": "AI Creative Workflow", "category": "Exploration & Speed", "level": 89, "shortCode": "AI", "note": "Rapid moodboarding & concept staging" }
+  ],
+  "clients": [
+    { "name": "Voxly", "sector": "Creator Platform", "logo": "/images/logos/voxly.jpg", "logoBg": "#5A5D61" },
+    { "name": "The Oasis Cafe", "sector": "Bakery X Cafe", "logo": "/images/logos/the-oasis-cafe-bakery.jpg", "logoBg": "#FFFFFF" },
+    { "name": "Nativ Foods", "sector": "Food & Beverage", "logo": "/images/logos/nativ-foods.jpg", "logoBg": "#FFFFFF" },
+    { "name": "Hilltop Immigration", "sector": "Global Mobility", "logo": "/images/logos/hilltop-immigration.jpg", "logoBg": "#FFFFFF" },
+    { "name": "Kingsgate Institute", "sector": "Executive Advisory", "logo": "/images/logos/kingsgate-advisors-institute.jpg", "logoBg": "#000073" },
+    { "name": "KOIYIOLA Global", "sector": "Enterprise & Trade", "logo": "/images/logos/koiyola-global-enterprise.jpg", "logoBg": "#FFFFFF" },
+    { "name": "LUWAWI", "sector": "Brand Identity", "logo": "/images/logos/luwawi.jpg", "logoBg": "#000000" },
+    { "name": "Cornerstone", "sector": "Afro-Caribbean Foodland", "logo": "/images/logos/cornerstone.jpg", "logoBg": "#FFFFFF" }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "quote": "Ayomide completely transformed how the market perceives us. Our investors literally commented on the clarity and authority of the new brand book during our seed pitch.",
+      "author": "Tunde Adeyemi",
+      "role": "Co-Founder & CEO",
+      "company": "Voxly",
+      "projectSlug": "voxly"
+    },
+    {
+      "id": "t2",
+      "quote": "Every cup, box, and menu card feels like a quiet work of art. Foot traffic and Instagram tags doubled inside the first two months of relaunching with The Oasis identity.",
+      "author": "Zainab Lawal",
+      "role": "Creative Director",
+      "company": "The Oasis Cafe X Bakery",
+      "projectSlug": "the-oasis-cafe-bakery"
+    },
+    {
+      "id": "t3",
+      "quote": "Rarely do you meet a designer who respects both aesthetic elegance and real-world deadlines. Nativ Foods now sits proudly beside international specialty brands on retail shelves.",
+      "author": "Chinedu Okafor",
+      "role": "Head of Brand",
+      "company": "Nativ Foods",
+      "projectSlug": "nativ-foods"
+    },
+    {
+      "id": "t4",
+      "quote": "From our passport dossiers to LinkedIn carousels, Ayomide gave Hilltop a calm, trustworthy institutional look that immediately elevated client confidence.",
+      "author": "Dr. Folake Balogun",
+      "role": "Managing Partner",
+      "company": "Hilltop Immigration",
+      "projectSlug": "hilltop-immigration"
+    },
+    {
+      "id": "t5",
+      "quote": "Precision, patience, and extraordinary taste. He translated decades of corporate credibility into a sharp modern system for KOIYIOLA without losing our heritage.",
+      "author": "Ibrahim Musa",
+      "role": "Operations Director",
+      "company": "KOIYIOLA Global Enterprise",
+      "projectSlug": "koiyola-global-enterprise"
+    },
+    {
+      "id": "t6",
+      "quote": "Our social engagement jumped dramatically once we moved to Ayomide's modular campaign layouts. Every post finally looks like it came from the same world-class studio.",
+      "author": "Blessing Ogunleye",
+      "role": "Marketing Lead",
+      "company": "Cornerstone Foodland",
+      "projectSlug": "cornerstone"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "period": "2022 — Present",
+      "role": "Freelance Graphic & Brand Identity Designer",
+      "organization": "Independent Practice",
+      "location": "Ibadan, Nigeria (Remote Worldwide)",
+      "type": "Experience",
+      "summary": "Leading end-to-end brand identity, packaging, marketing campaign, and social media design projects for startups, hospitality brands, consultancies, and enterprises.",
+      "highlights": [
+        "Delivered 48+ brand, print, and digital campaign projects with 95%+ repeat/referral rate",
+        "Crafted scalable identity systems for Voxly, The Oasis Cafe X Bakery, Nativ Foods, LUWAWI, and KOIYIOLA",
+        "Integrated AI-assisted rapid visualization into classic Illustrator & Photoshop workflows"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "period": "2023 — 2024",
+      "role": "IT Support Specialist",
+      "organization": "Technical Operations & Infrastructure",
+      "location": "Ibadan, Nigeria",
+      "type": "Experience",
+      "summary": "Managed workstation reliability, troubleshooting, software deployment, and cross-team technical documentation while maintaining sharp analytical problem-solving.",
+      "highlights": [
+        "Resolved hardware, network, and creative software environment issues across teams",
+        "Streamlined file archival, backup hygiene, and digital asset management workflows",
+        "Translated complex technical constraints into smooth user-centered guidance"
+      ]
+    },
+    {
+      "id": "exp-3",
+      "period": "2022 — 2023",
+      "role": "Full-Stack Development Intern",
+      "organization": "Software Engineering Program",
+      "location": "Nigeria",
+      "type": "Experience",
+      "summary": "Collaborated on responsive frontend interfaces, component architecture, and web deployment — bridging design intent seamlessly with production engineering.",
+      "highlights": [
+        "Built modern web UI prototypes with clean typographic hierarchy and accessibility",
+        "Learned developer handoff empathy, grid tokens, and scalable design systems",
+        "Enhanced creative deliverables with interactive web-ready asset preparation"
+      ]
+    },
+    {
+      "id": "edu-1",
+      "period": "2019 — 2024",
+      "role": "Higher Education & Continuous Creative Mastery",
+      "organization": "Academic & Self-Directed Design Studies",
+      "location": "Nigeria",
+      "type": "Education",
+      "summary": "Grounded in analytical thinking, digital technology, and disciplined self-study across Swiss grid systems, brand strategy, typography, and motion principles.",
+      "highlights": [
+        "Intensive study of editorial layout, print production, and brand psychology",
+        "Ongoing exploration of Figma systems, After Effects motion, and creative direction"
+      ]
+    }
+  ],
+  "quotes": [
+    { "text": "Design is so simple, that's why it is so complicated.", "author": "Paul Rand" },
+    { "text": "Styles come and go. Good design is a language, not a style.", "author": "Massimo Vignelli" },
+    { "text": "Less, but better.", "author": "Dieter Rams" },
+    { "text": "Words have meaning, type has spirit.", "author": "Paula Scher" },
+    { "text": "People ignore design that ignores people.", "author": "Frank Chimero" },
+    { "text": "Simplicity is about subtracting the obvious and adding the meaningful.", "author": "John Maeda" }
+  ]
+}

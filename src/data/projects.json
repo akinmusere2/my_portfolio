@@ -1,0 +1,1040 @@
+[
+  {
+    "slug": "voxly",
+    "index": "01",
+    "title": "Voxly Brand Identity",
+    "subtitle": "Where every voice finds its community — brand identity built for writers, bloggers, and creators.",
+    "categories": ["Brand Identity", "Logo", "Social Media"],
+    "year": "2026",
+    "client": "Voxly",
+    "location": "Remote / Global",
+    "role": "Brand Identity Designer",
+    "duration": "5 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/246858099/Voxly-Brand-Identity",
+    "coverImage": "/images/portfolio/voxly.jpg",
+    "heroImage": "/images/portfolio/voxly.jpg",
+    "logoImage": "/images/logos/voxly.jpg",
+    "imageBg": "#4D5054",
+    "imageFit": "cover",
+    "accentTone": "#F15A3A",
+    "featured": true,
+    "overview": "Voxly is a brand identity system crafted for writers, bloggers, and creators who want to connect, share, and grow together. Spanning logo architecture, color palette, typography, Instagram posts, app mockups, email newsletters, and banner ads, the identity balances expressive warmth with crisp digital clarity.",
+    "challenge": "Creator communities often swing between loud neon noise and overly corporate dashboards. Voxly needed an unmistakable, welcoming identity system built to scale across mobile interfaces, newsletters, and social feeds.",
+    "solution": "A bold vermilion-orange speech-bubble mark paired with a clean split-color wordmark (Vox in crisp white, ly in energetic orange) grounded over textured charcoal slate and minimal editorial typography.",
+    "designProcess": [
+      {
+        "phase": "01 · System",
+        "title": "Logo & Mark Architecture",
+        "detail": "Built a friendly geometric chat-bubble icon with three expressive dots designed for sharp recognition at mobile app-icon scale."
+      },
+      {
+        "phase": "02 · Palette",
+        "title": "Warm Signal Contrast",
+        "detail": "Paired expressive vermilion orange with calm neutral slate and clean white to give creator voices instant spotlight."
+      },
+      {
+        "phase": "03 · Rollout",
+        "title": "Cross-Platform Assets",
+        "detail": "Extended the identity across Instagram posts, app UI mockups, email newsletters, and digital banner ads."
+      }
+    ],
+    "colors": [
+      { "name": "Voxly Vermilion", "hex": "#F15A3A", "role": "Primary Accent" },
+      { "name": "Slate Texture", "hex": "#4D5054", "role": "Hero Backdrop" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Primary Wordmark", "textDark": true },
+      { "name": "Deep Charcoal", "hex": "#1E2022", "role": "UI Contrast Base" }
+    ],
+    "typography": {
+      "display": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Clean Geometric Sans",
+        "weights": "600 / 700",
+        "sample": "Where every voice finds its community."
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Digital UI Sans",
+        "weights": "400 / 500",
+        "sample": "Logo System · Color Palette · Typography · Instagram Posts · App Mockup · Email Newsletter · Banner Ads"
+      },
+      "rationale": "Approachable geometric curves reinforce community openness while strong tracking keeps headings bold across feeds and screens."
+    },
+    "applications": [
+      "Logo System",
+      "Color Palette",
+      "Typography Guidelines",
+      "Instagram Posts",
+      "App Mockup",
+      "Email Newsletter",
+      "Banner Ads"
+    ],
+    "mockups": [
+      "Full brand identity hero cover",
+      "Logo lockup crop",
+      "Social & newsletter suite",
+      "App interface staging"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/voxly.jpg",
+        "alt": "Voxly Brand Identity System cover from Behance",
+        "caption": "Original Behance presentation cover showcasing the Voxly brand system tagline and deliverables.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/voxly.jpg",
+        "alt": "Voxly logo lockup cropped from Behance portfolio",
+        "caption": "Close-up crop of the primary Voxly speech-bubble icon and split-color wordmark.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/portfolio/voxly.jpg",
+        "alt": "Voxly Brand Identity monochrome contrast proof",
+        "caption": "Monochrome value proof checking contrast balance across textured surfaces.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "Delivered a unified, creator-first visual system covering identity, social, app UI, and newsletter channels ready for rapid community growth.",
+      "metrics": [
+        { "value": "7", "label": "Core brand deliverables unified" },
+        { "value": "2026", "label": "Latest Behance identity system" },
+        { "value": "100%", "label": "Consistent dark/light signal ratio" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop", "Figma"],
+    "services": ["Brand Identity", "Logo Design", "Color & Type", "Social Posts", "App Mockup", "Email Newsletter"]
+  },
+  {
+    "slug": "the-oasis-cafe-bakery",
+    "index": "02",
+    "title": "The Oasis Cafe X Bakery",
+    "subtitle": "Warm, expressive script logotype crafted for a welcoming modern cafe & bakery.",
+    "categories": ["Brand Identity", "Logo", "Print"],
+    "year": "2026",
+    "client": "The Oasis Bakery X Cafe",
+    "location": "Nigeria",
+    "role": "Brand & Logo Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243846031/The-Oasis-Cafe-X-Bakery",
+    "coverImage": "/images/logos/the-oasis-cafe-bakery.jpg",
+    "heroImage": "/images/portfolio/the-oasis-cafe-bakery.jpg",
+    "logoImage": "/images/logos/the-oasis-cafe-bakery.jpg",
+    "imageBg": "#FFFFFF",
+    "imageFit": "contain",
+    "accentTone": "#EA5800",
+    "featured": true,
+    "overview": "The Oasis Bakery X Cafe combines handcrafted warmth with bold modern hospitality energy. I designed a flowing orange brush-script wordmark anchored by a crisp, widely tracked sans-serif descriptor built to shine across coffee cups, pastry bags, signage, and social menus.",
+    "challenge": "Hospitality logos must feel appetizing, inviting, and handcrafted without losing clarity on curved paper cups, aprons, or small social avatars.",
+    "solution": "A bold tangerine-orange custom-styled script wordmark paired against deep plum-espresso uppercase lettering on a clean white ground for immediate appetite appeal and effortless print reproduction.",
+    "designProcess": [
+      {
+        "phase": "01 · Mood",
+        "title": "Hospitality Warmth Study",
+        "detail": "Selected energetic tangerine orange to evoke oven warmth, fresh pastries, and inviting morning light."
+      },
+      {
+        "phase": "02 · Type",
+        "title": "Script & Sans Contrast",
+        "detail": "Balanced expressive handwritten curves of 'The Oasis' with structured tracked capitals for 'BAKERY X CAFE'."
+      },
+      {
+        "phase": "03 · Print",
+        "title": "Single-Ink Flexibility",
+        "detail": "Kept vector strokes bold and self-contained for crisp stamping, embossing, vinyl signage, and digital icons."
+      }
+    ],
+    "colors": [
+      { "name": "Oasis Tangerine", "hex": "#EA5800", "role": "Primary Script Wordmark" },
+      { "name": "Espresso Plum", "hex": "#2E1A22", "role": "Descriptor Typography" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Primary Canvas", "textDark": true },
+      { "name": "Soft Warm Tint", "hex": "#F8F6F2", "role": "Packaging Alternate", "textDark": true }
+    ],
+    "typography": {
+      "display": {
+        "name": "Custom Script Style",
+        "classification": "Warm Brush Script",
+        "weights": "Bold",
+        "sample": "The Oasis"
+      },
+      "body": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Tracked Geometric Sans",
+        "weights": "500 / 600",
+        "sample": "BAKERY X CAFE"
+      },
+      "rationale": "Hand-crafted script curves signal fresh baking warmth while spaced clean sans keeps the sub-descriptor unmistakably crisp."
+    },
+    "applications": [
+      "Primary Logo Lockup",
+      "Bakery Packaging & Bags",
+      "Takeaway Coffee Cups",
+      "Menu Boards & Signage",
+      "Social Media Avatars"
+    ],
+    "mockups": [
+      "Primary white-ground logo",
+      "Cropped horizontal lockup",
+      "Monochrome stamp proof"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/the-oasis-cafe-bakery.jpg",
+        "alt": "The Oasis Bakery X Cafe official Behance logo",
+        "caption": "Official Behance logo presentation for The Oasis Bakery X Cafe.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/the-oasis-cafe-bakery.jpg",
+        "alt": "The Oasis Bakery X Cafe cropped logotype",
+        "caption": "Tight-cropped script wordmark and tracked descriptor lockup.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/the-oasis-cafe-bakery.jpg",
+        "alt": "The Oasis Bakery X Cafe monochrome stamp test",
+        "caption": "High-contrast monochrome test for kraft stamps and single-color foil.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "A memorable, appetite-forward hospitality wordmark ready for seamless printing across cups, boxes, aprons, and Instagram branding.",
+      "metrics": [
+        { "value": "2", "label": "High-contrast brand ink colors" },
+        { "value": "100%", "label": "Scalable vector stroke clarity" },
+        { "value": "1:1", "label": "Ready for badges & social marks" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop", "CorelDRAW"],
+    "services": ["Logo Design", "Brand Identity", "Print Prep", "Color Architecture"]
+  },
+  {
+    "slug": "nativ-foods",
+    "index": "03",
+    "title": "Nativ Foods",
+    "subtitle": "Playful, unmistakable food-brand wordmark built around joy, flavor, and bold color.",
+    "categories": ["Brand Identity", "Logo", "Marketing"],
+    "year": "2026",
+    "client": "Nativ Foods",
+    "location": "Nigeria",
+    "role": "Brand & Logo Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243845683/Nativ-Foods",
+    "coverImage": "/images/logos/nativ-foods.jpg",
+    "heroImage": "/images/portfolio/nativ-foods.jpg",
+    "logoImage": "/images/logos/nativ-foods.jpg",
+    "imageBg": "#FFFFFF",
+    "imageFit": "contain",
+    "accentTone": "#E60012",
+    "featured": true,
+    "overview": "Nativ Foods celebrates bold flavor and approachable joy. The logo pairs playful hand-cut lowercase lettering with a cheeky smiling mouth and tongue flourish — instantly communicating delicious taste in a single glance.",
+    "challenge": "Food brands need instant personality and emotional warmth on crowded delivery apps and retail packaging without becoming cluttered or hard to read.",
+    "solution": "A single punchy chili-red ink color unifying friendly organic typography with an iconic smiling icon that doubles cleanly as a standalone sticker or app avatar.",
+    "designProcess": [
+      {
+        "phase": "01 · Concept",
+        "title": "Flavor Emotion Symbol",
+        "detail": "Combined human appetite cues (a playful lick-the-lips smile) directly beneath the stacked brand name."
+      },
+      {
+        "phase": "02 · Type",
+        "title": "Stacked Lowercase Rhythm",
+        "detail": "Used friendly rounded lowercase letters with subtle hand-drawn character for warmth and authenticity."
+      },
+      {
+        "phase": "03 · Color",
+        "title": "Single-Color Punch",
+        "detail": "Committed to high-energy chili red for classic culinary impact and ultra-efficient packaging print runs."
+      }
+    ],
+    "colors": [
+      { "name": "Chili Appetite Red", "hex": "#E60012", "role": "Primary Logo Ink" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Primary Canvas", "textDark": true },
+      { "name": "Deep Crimson", "hex": "#B8000F", "role": "Shade Variant" },
+      { "name": "Charcoal Neutral", "hex": "#181818", "role": "Support Body Copy" }
+    ],
+    "typography": {
+      "display": {
+        "name": "Organic Hand-Cut Sans",
+        "classification": "Playful Food Display",
+        "weights": "Bold",
+        "sample": "nativ foods"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Clean Neutral Sans",
+        "weights": "400 / 500",
+        "sample": "Bold authentic taste, crafted to make every meal memorable."
+      },
+      "rationale": "Approachable rounded letterforms mirror the smiling tongue emblem, creating instant friendly recall."
+    },
+    "applications": [
+      "Primary Stacked Logo",
+      "Food Packaging Labels",
+      "Delivery Bags & Stickers",
+      "Social Media Profile Badge",
+      "Promotional Flyers"
+    ],
+    "mockups": [
+      "Primary Behance artwork",
+      "Cropped stacked emblem",
+      "Monochrome stamp proof"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/nativ-foods.jpg",
+        "alt": "Nativ Foods official logo from Behance",
+        "caption": "Official Behance logo presentation for Nativ Foods.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/nativ-foods.jpg",
+        "alt": "Nativ Foods cropped wordmark and smile icon",
+        "caption": "Tight crop of the hand-cut chili-red wordmark and signature smile emblem.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/nativ-foods.jpg",
+        "alt": "Nativ Foods monochrome logo proof",
+        "caption": "Single-ink monochrome check ensuring clean reproduction on kraft bags.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "A joyful, single-color food brand identity engineered for instant shelf recognition and affordable multi-surface printing.",
+      "metrics": [
+        { "value": "1", "label": "Signature high-energy brand ink" },
+        { "value": "100%", "label": "Icon works standalone or stacked" },
+        { "value": "High", "label": "Instant recall on small app icons" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop"],
+    "services": ["Logo Design", "Brand Identity", "Packaging Marks"]
+  },
+  {
+    "slug": "hilltop-immigration",
+    "index": "04",
+    "title": "Hilltop Immigration",
+    "subtitle": "Trustworthy global mobility identity uniting diplomatic serif poise with a crimson Canadian maple emblem.",
+    "categories": ["Brand Identity", "Logo", "Marketing"],
+    "year": "2026",
+    "client": "Hilltop Immigration",
+    "location": "Nigeria / Canada",
+    "role": "Brand Identity Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243775219/Hilltop-Immigration",
+    "coverImage": "/images/logos/hilltop-immigration.jpg",
+    "heroImage": "/images/portfolio/hilltop-immigration.jpg",
+    "logoImage": "/images/logos/hilltop-immigration.jpg",
+    "imageBg": "#FFFFFF",
+    "imageFit": "contain",
+    "accentTone": "#E31837",
+    "featured": true,
+    "overview": "Hilltop Immigration guides clients smoothly through international relocation and Canadian pathways. The logo pairs dignified deep-navy serif lettering with a sweeping crimson arc and a clean maple-leaf emblem nestled directly inside the letter 'o'.",
+    "challenge": "Immigration consultancies rely completely on trust and institutional credibility. The mark needed to clearly signal Canadian relocation expertise without looking like a generic clip-art flag.",
+    "solution": "A refined editorial wordmark integrating the maple leaf naturally inside the counterform of the 'o', crowned by an optimistic red trajectory arc symbolizing upward movement and arrival.",
+    "designProcess": [
+      {
+        "phase": "01 · Integration",
+        "title": "Symbolic Counterform",
+        "detail": "Placed the crisp white Canadian maple leaf inside a crimson circle replacing the 'o' in Hilltop."
+      },
+      {
+        "phase": "02 · Trajectory",
+        "title": "Rising Horizon Arc",
+        "detail": "Added a bold red arch spanning 'lto' to reinforce the hilltop ascent and cross-border journey."
+      },
+      {
+        "phase": "03 · Authority",
+        "title": "Serif + Sans Lockup",
+        "detail": "Balanced stately navy serif lettering with spaced crimson sans capitals for 'IMMIGRATION'."
+      }
+    ],
+    "colors": [
+      { "name": "Diplomatic Navy", "hex": "#1B2C45", "role": "Primary Serif Wordmark" },
+      { "name": "Maple Crimson", "hex": "#E31837", "role": "Arc, Leaf Badge & Descriptor" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Primary Canvas", "textDark": true },
+      { "name": "Cool Slate", "hex": "#667085", "role": "Secondary Copy" }
+    ],
+    "typography": {
+      "display": {
+        "name": "High-Contrast Editorial Serif",
+        "classification": "Authoritative Serif",
+        "weights": "Bold",
+        "sample": "Hilltop"
+      },
+      "body": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Clean Tracked Sans",
+        "weights": "500 / 600",
+        "sample": "IMMIGRATION"
+      },
+      "rationale": "Strong vertical serif stems evoke legal reliability while wide sans tracking anchors institutional polish."
+    },
+    "applications": [
+      "Primary Horizontal Logo",
+      "Document Letterheads",
+      "Social Media Headers",
+      "Business Cards",
+      "Consultation Presentations"
+    ],
+    "mockups": [
+      "Behance primary showcase",
+      "Tight horizontal crop",
+      "Monochrome stamp proof"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/hilltop-immigration.jpg",
+        "alt": "Hilltop Immigration official logo from Behance",
+        "caption": "Official Behance logo presentation for Hilltop Immigration.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/hilltop-immigration.jpg",
+        "alt": "Hilltop Immigration cropped wordmark with maple leaf",
+        "caption": "Detail crop highlighting the crimson trajectory arc and integrated maple-leaf counterform.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/hilltop-immigration.jpg",
+        "alt": "Hilltop Immigration monochrome logo proof",
+        "caption": "Monochrome letterhead and official stamp verification.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "A dignified, unmistakable immigration advisory identity that instantly communicates Canadian pathway focus and calm credibility.",
+      "metrics": [
+        { "value": "2", "label": "Iconic patriotic brand hues" },
+        { "value": "100%", "label": "Integrated symbolic wordmark" },
+        { "value": "Print", "label": "Sharp across web & dossiers" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop"],
+    "services": ["Logo Design", "Brand Identity", "Typography Pairing"]
+  },
+  {
+    "slug": "kingsgate-advisors-institute",
+    "index": "05",
+    "title": "Kingsgate Advisors Institute",
+    "subtitle": "Bold royal-navy and golden-yellow radial geometric emblem built for authority and clarity.",
+    "categories": ["Brand Identity", "Logo"],
+    "year": "2026",
+    "client": "Kingsgate Advisors Institute",
+    "location": "Nigeria",
+    "role": "Brand & Logo Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243843899/Kingsgate-Advisors-Institute",
+    "coverImage": "/images/logos/kingsgate-advisors-institute.jpg",
+    "heroImage": "/images/portfolio/kingsgate-advisors-institute.jpg",
+    "logoImage": "/images/logos/kingsgate-advisors-institute.jpg",
+    "imageBg": "#000073",
+    "imageFit": "contain",
+    "accentTone": "#FFE600",
+    "featured": true,
+    "overview": "Kingsgate Advisors Institute required an iconic, unmistakable symbol that radiates strategic leadership, clarity, and converging expertise. Built around bold geometric symmetry, the golden radial mark stands powerfully against deep royal navy.",
+    "challenge": "Advisory institutes frequently rely on dated crests packed with tiny details that break down on mobile icons and modern slide decks.",
+    "solution": "A bold, minimal three-branch radial mark evoking both an abstract 'K' and a converging compass point — rendered in vivid golden yellow on authoritative midnight navy for commanding modern presence.",
+    "designProcess": [
+      {
+        "phase": "01 · Geometry",
+        "title": "Radial 'K' Abstraction",
+        "detail": "Constructed three rounded angular arms radiating inward around a clean negative-space center."
+      },
+      {
+        "phase": "02 · Contrast",
+        "title": "High-Visibility Royal Palette",
+        "detail": "Paired deep indigo navy (#000073) with bright sovereign yellow (#FFE600) for unmistakable recall."
+      },
+      {
+        "phase": "03 · Scale",
+        "title": "Favicon-to-Banner Strength",
+        "detail": "Verified crisp optical spacing at tiny app icons, social badges, certificates, and event backdrops."
+      }
+    ],
+    "colors": [
+      { "name": "Kingsgate Royal Navy", "hex": "#000073", "role": "Primary Background" },
+      { "name": "Sovereign Gold", "hex": "#FFE600", "role": "Primary Emblem" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Inverse Option", "textDark": true },
+      { "name": "Deep Ink", "hex": "#090933", "role": "Dark Accent" }
+    ],
+    "typography": {
+      "display": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Geometric Executive Sans",
+        "weights": "600 / 700",
+        "sample": "Kingsgate Advisors Institute"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Neutral Sans",
+        "weights": "400 / 500",
+        "sample": "Guiding leaders, strategy, and institutional excellence."
+      },
+      "rationale": "Clean executive sans geometry complements the rounded inner curves of the bold radial emblem."
+    },
+    "applications": [
+      "Primary Emblem Mark",
+      "Social & App Avatars",
+      "Lecture Slide Decks",
+      "Certificates & Pins",
+      "Event Signage"
+    ],
+    "mockups": [
+      "Primary navy & gold mark",
+      "Cropped emblem close-up",
+      "Monochrome contrast proof"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/kingsgate-advisors-institute.jpg",
+        "alt": "Kingsgate Advisors Institute official Behance logo",
+        "caption": "Official Behance logo presentation for Kingsgate Advisors Institute.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/kingsgate-advisors-institute.jpg",
+        "alt": "Kingsgate radial geometric K emblem crop",
+        "caption": "Tight crop of the converging golden-yellow geometric 'K' mark.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/kingsgate-advisors-institute.jpg",
+        "alt": "Kingsgate monochrome proof",
+        "caption": "High-contrast monochrome test for embossing and single-ink stationery.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "A modern, timeless institutional mark that replaces cluttered heraldry with confident geometric simplicity.",
+      "metrics": [
+        { "value": "3", "label": "Balanced converging mark strokes" },
+        { "value": "100%", "label": "Icon-first digital scalability" },
+        { "value": "AA+", "label": "Extreme foreground/ground contrast" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop"],
+    "services": ["Logo Design", "Emblem Construction", "Brand Identity"]
+  },
+  {
+    "slug": "koiyola-global-enterprise",
+    "index": "06",
+    "title": "KOIYIOLA Global Enterprise",
+    "subtitle": "Strong geometric boxed 'K' monogram and bold cobalt corporate wordmark.",
+    "categories": ["Brand Identity", "Logo", "Print"],
+    "year": "2026",
+    "client": "KOIYIOLA Global Enterprise",
+    "location": "Nigeria",
+    "role": "Brand & Logo Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243844979/KOIYIOLA-Global-Enterprise",
+    "coverImage": "/images/logos/koiyola-global-enterprise.jpg",
+    "heroImage": "/images/portfolio/koiyola-global-enterprise.jpg",
+    "logoImage": "/images/logos/koiyola-global-enterprise.jpg",
+    "imageBg": "#FFFFFF",
+    "imageFit": "contain",
+    "accentTone": "#0000A8",
+    "featured": true,
+    "overview": "KOIYIOLA Global Enterprise demanded a bold, structured corporate mark built for broad commercial enterprise. The solution combines a solid cobalt rounded-square 'K' monogram sliced with crisp architectural diagonals alongside an assertive uppercase wordmark.",
+    "challenge": "Corporate enterprise marks must read decisively on shipping cartons, invoices, ID badges, shirts, and digital profiles alike.",
+    "solution": "A single confident royal-cobalt ink uniting geometric negative-space precision with stacked uppercase sans typography aligned to an exact vertical grid.",
+    "designProcess": [
+      {
+        "phase": "01 · Monogram",
+        "title": "Sliced Geometric 'K'",
+        "detail": "Carved a crisp dynamic 'K' inside a solid rounded square using balanced diagonal line cuts."
+      },
+      {
+        "phase": "02 · Lockup",
+        "title": "Exact Height Alignment",
+        "detail": "Aligned 'KOIYIOLA' and 'GLOBAL ENTERPRISE' cleanly to the monogram's top and bottom baselines."
+      },
+      {
+        "phase": "03 · Trust",
+        "title": "Royal Cobalt Corporate Ink",
+        "detail": "Selected deep electric cobalt blue (#0000A8) to signal reliability, commerce, and modern scale."
+      }
+    ],
+    "colors": [
+      { "name": "Enterprise Cobalt", "hex": "#0000A8", "role": "Primary Brand Mark" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Primary Canvas", "textDark": true },
+      { "name": "Deep Royal", "hex": "#000078", "role": "Hover / Shade" },
+      { "name": "Slate Gray", "hex": "#5C6470", "role": "Document Body Text" }
+    ],
+    "typography": {
+      "display": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Corporate Geometric Sans",
+        "weights": "700 / 800",
+        "sample": "KOIYIOLA"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Clean Light Caps",
+        "weights": "400 / 500",
+        "sample": "GLOBAL ENTERPRISE"
+      },
+      "rationale": "Heavy uppercase primary type anchored by refined lighter sub-copy balances power with modern discipline."
+    },
+    "applications": [
+      "Primary Horizontal Lockup",
+      "Standalone Boxed 'K' Icon",
+      "Invoices & Letterheads",
+      "Branded Uniforms & Signage",
+      "Corporate Profiles"
+    ],
+    "mockups": [
+      "Full Behance artwork",
+      "Cropped horizontal wordmark",
+      "Monochrome proof"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/koiyola-global-enterprise.jpg",
+        "alt": "KOIYIOLA Global Enterprise official logo from Behance",
+        "caption": "Official Behance logo presentation for KOIYIOLA Global Enterprise.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/koiyola-global-enterprise.jpg",
+        "alt": "KOIYIOLA Global Enterprise cropped logo",
+        "caption": "Tight horizontal crop showing boxed 'K' negative-space cuts and stacked alignment.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/koiyola-global-enterprise.jpg",
+        "alt": "KOIYIOLA monochrome logo proof",
+        "caption": "Single-color stamp and invoice reproduction check.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "A bold, single-ink corporate identity engineered for effortless deployment across print, apparel, signage, and digital enterprise touchpoints.",
+      "metrics": [
+        { "value": "1", "label": "Iconic cobalt corporate ink" },
+        { "value": "100%", "label": "Grid-aligned lockup proportions" },
+        { "value": "High", "label": "Instant legibility at small scale" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop", "CorelDRAW"],
+    "services": ["Logo Design", "Monogram System", "Brand Identity"]
+  },
+  {
+    "slug": "luwawi",
+    "index": "07",
+    "title": "LUWAWI",
+    "subtitle": "Hypnotic monochrome circular monogram constructed from interlocked serif 'W' marks.",
+    "categories": ["Brand Identity", "Logo"],
+    "year": "2026",
+    "client": "LUWAWI",
+    "location": "Nigeria / International",
+    "role": "Brand & Logo Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243845307/LUWAWI",
+    "coverImage": "/images/logos/luwawi.jpg",
+    "heroImage": "/images/portfolio/luwawi.jpg",
+    "logoImage": "/images/logos/luwawi.jpg",
+    "imageBg": "#000000",
+    "imageFit": "contain",
+    "accentTone": "#111111",
+    "featured": true,
+    "overview": "LUWAWI is a striking exercise in pure monochrome restraint. Six crisp serif 'W' forms rotate around a central negative-space aperture to form an architectural circular crest that commands immediate attention on pure black.",
+    "challenge": "Creating an unforgettable luxury emblem using strictly black and white — zero color tricks, zero gradients, pure form and optical rhythm.",
+    "solution": "A precision-rotated radial monogram built from high-contrast serif 'W' letterforms celebrating rhythm, symmetry, and timeless editorial poise.",
+    "designProcess": [
+      {
+        "phase": "01 · Form",
+        "title": "Radial Typographic Study",
+        "detail": "Rotated the brand's signature 'W' glyph in exact 60° increments to build an unbroken circular wreath."
+      },
+      {
+        "phase": "02 · Balance",
+        "title": "Optical Spacing Tuning",
+        "detail": "Refined serif bracket clearances so every negative-space wedge breathes harmoniously on dark backgrounds."
+      },
+      {
+        "phase": "03 · Purity",
+        "title": "Pure Black & White Spec",
+        "detail": "Locked the identity to pure monochrome (#000000 / #FFFFFF) for effortless foil stamping, weaving, and embroidery."
+      }
+    ],
+    "colors": [
+      { "name": "Void Black", "hex": "#000000", "role": "Primary Canvas" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Radial Monogram", "textDark": true },
+      { "name": "Soft Graphite", "hex": "#2A2A2A", "role": "Subtle Emboss Option" },
+      { "name": "Alabaster", "hex": "#F5F5F5", "role": "Inverse Print Stock", "textDark": true }
+    ],
+    "typography": {
+      "display": {
+        "name": "Instrument Serif",
+        "classification": "High-Contrast Editorial Serif",
+        "weights": "400 / Regular",
+        "sample": "LUWAWI"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Minimal Geometric Sans",
+        "weights": "400 / 500",
+        "sample": "Monochrome geometry built around six interlocked letterforms."
+      },
+      "rationale": "Sharp serif terminals lend sculptural couture character to a minimalist radial seal."
+    },
+    "applications": [
+      "Primary Radial Crest",
+      "Woven Garment Labels",
+      "Blind-Embossed Packaging",
+      "Social Profile Emblem",
+      "Merchandise & Seals"
+    ],
+    "mockups": [
+      "Full black-ground artwork",
+      "Trimmed circular emblem",
+      "High-contrast negative study"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/luwawi.jpg",
+        "alt": "LUWAWI official Behance monochrome circular monogram",
+        "caption": "Official Behance presentation of the LUWAWI monochrome radial monogram.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/luwawi.jpg",
+        "alt": "LUWAWI radial monogram tight crop",
+        "caption": "Close-up inspection of the six symmetrically rotated serif 'W' marks.",
+        "aspect": "square",
+        "treatment": "normal"
+      }
+    ],
+    "results": {
+      "summary": "A bold, instantly recognizable monochrome crest engineered to age effortlessly across fashion, lifestyle, and digital applications.",
+      "metrics": [
+        { "value": "6×", "label": "Interlocked radial serif units" },
+        { "value": "60°", "label": "Precision rotational symmetry" },
+        { "value": "B&W", "label": "Pure timeless monochrome palette" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop"],
+    "services": ["Logo Design", "Monogram Craft", "Brand Identity"]
+  },
+  {
+    "slug": "cornerstone",
+    "index": "08",
+    "title": "Cornerstone",
+    "subtitle": "Afro-Caribbean Foodland brand identity uniting a clever 'C' shopping cart mark with fresh green & slate tones.",
+    "categories": ["Brand Identity", "Logo", "Print"],
+    "year": "2026",
+    "client": "Cornerstone Afro-Caribbean Foodland",
+    "location": "International / Retail",
+    "role": "Brand & Logo Designer",
+    "duration": "3 Weeks",
+    "behanceUrl": "https://www.behance.net/gallery/243774613/Cornerstone",
+    "coverImage": "/images/logos/cornerstone.jpg",
+    "heroImage": "/images/portfolio/cornerstone.jpg",
+    "logoImage": "/images/logos/cornerstone.jpg",
+    "imageBg": "#FFFFFF",
+    "imageFit": "contain",
+    "accentTone": "#4B9436",
+    "featured": true,
+    "overview": "Cornerstone Afro-Caribbean Foodland is a vibrant specialty grocery destination. I designed a memorable circular badge merging the letter 'C' with a minimalist shopping cart, paired with warm authoritative serif lettering and italic descriptor typography.",
+    "challenge": "Specialty food supermarkets need to look clean, welcoming, fresh, and easy to spot on large outdoor storefront signage and grocery bags.",
+    "solution": "A smooth slate-to-fresh-green circular emblem framing a bold negative-space 'C' cart silhouette — uniting fresh produce vitality with trustworthy retail structure.",
+    "designProcess": [
+      {
+        "phase": "01 · Icon",
+        "title": "Hidden 'C' Cart Concept",
+        "detail": "Integrated Cornerstone's initial directly into a clean rounded shopping cart silhouette inside a circular badge."
+      },
+      {
+        "phase": "02 · Gradient",
+        "title": "Slate to Fresh Green",
+        "detail": "Used a refined gradient from deep slate-navy to crisp leaf green to express both trust and fresh ingredients."
+      },
+      {
+        "phase": "03 · Type",
+        "title": "Serif & Italic Descriptor",
+        "detail": "Paired friendly bold serif 'Cornerstone' with crisp italic capitals for 'AFRO-CARIBBEAN FOODLAND'."
+      }
+    ],
+    "colors": [
+      { "name": "Fresh Leaf Green", "hex": "#62A73B", "role": "Grocery Freshness Gradient" },
+      { "name": "Retail Slate Navy", "hex": "#1B2A38", "role": "Gradient Base & Wordmark" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Cart Icon & Canvas", "textDark": true },
+      { "name": "Market Moss", "hex": "#3C6E42", "role": "Midtone Harmony" }
+    ],
+    "typography": {
+      "display": {
+        "name": "Instrument Serif",
+        "classification": "Welcoming Classic Serif",
+        "weights": "Bold",
+        "sample": "Cornerstone"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Italic Tracked Sans",
+        "weights": "500 Italic",
+        "sample": "AFRO-CARIBBEAN FOODLAND"
+      },
+      "rationale": "Approachable serif curves make neighborhood grocery shopping feel warm, established, and community-rooted."
+    },
+    "applications": [
+      "Storefront Signage",
+      "Shopping Bags & Aprons",
+      "Circular Badge Icon",
+      "Price Tags & Flyers",
+      "Social Media Avatars"
+    ],
+    "mockups": [
+      "Full Behance logo showcase",
+      "Cropped stacked lockup",
+      "Monochrome stamp test"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/cornerstone.jpg",
+        "alt": "Cornerstone Afro-Caribbean Foodland official logo from Behance",
+        "caption": "Official Behance logo presentation for Cornerstone Afro-Caribbean Foodland.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/cornerstone.jpg",
+        "alt": "Cornerstone cropped shopping cart C badge and wordmark",
+        "caption": "Tight crop showcasing the negative-space 'C' shopping cart mark inside the green-slate gradient circle.",
+        "aspect": "square",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/logos/cornerstone.jpg",
+        "alt": "Cornerstone monochrome badge test",
+        "caption": "Monochrome test confirming silhouette clarity for receipts and stamps.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "A clever, immediately readable retail identity designed to feel fresh and established on outdoor storefronts, totes, and digital flyers.",
+      "metrics": [
+        { "value": "2-in-1", "label": "Combined 'C' & shopping cart icon" },
+        { "value": "100%", "label": "Storefront-to-bag scalability" },
+        { "value": "Fresh", "label": "Distinctive slate-to-leaf palette" }
+      ]
+    },
+    "software": ["Adobe Illustrator", "Adobe Photoshop", "CorelDRAW"],
+    "services": ["Logo Design", "Retail Identity", "Typography Pairing"]
+  },
+  {
+    "slug": "brand-social-media-designs",
+    "index": "09",
+    "title": "Brand Social Media Designs",
+    "subtitle": "High-impact financial & corporate social media campaign graphics — featuring Page Asset Management Limited.",
+    "categories": ["Social Media", "Campaigns", "Marketing"],
+    "year": "2026",
+    "client": "Page Asset Management Limited & Brands",
+    "location": "Nigeria",
+    "role": "Social Media & Campaign Designer",
+    "duration": "Ongoing Series",
+    "behanceUrl": "https://www.behance.net/gallery/251431227/Brand-Social-Media-Designs",
+    "coverImage": "/images/portfolio/brand-social-media-designs.jpg",
+    "heroImage": "/images/portfolio/brand-social-media-designs.jpg",
+    "imageBg": "#EAE7E1",
+    "imageFit": "poster",
+    "accentTone": "#F26500",
+    "featured": true,
+    "overview": "A curated Behance showcase of polished brand social media communications — anchored by seasonal campaign design for Page Asset Management Limited. Every creative balances sharp product-context compositing, regulatory footer clarity, and unmistakable brand color cohesion.",
+    "challenge": "Financial and regulated corporate brands must publish timely, engaging social posts without sacrificing institutional credibility or cluttering the frame.",
+    "solution": "Clean smartwatch perspective compositing placing the message naturally inside the screen frame, highlighted with signature brand orange and a structured contact footer bar.",
+    "designProcess": [
+      {
+        "phase": "01 · Concept",
+        "title": "Contextual Visual Staging",
+        "detail": "Positioned the monthly greeting naturally inside a sleek smartwatch display to break away from flat stock templates."
+      },
+      {
+        "phase": "02 · Hierarchy",
+        "title": "Mobile-First Readability",
+        "detail": "Balanced energetic orange headlines with crisp white body copy and clear SEC regulatory disclosure lines."
+      },
+      {
+        "phase": "03 · Footer",
+        "title": "Structured Contact Ribbon",
+        "detail": "Anchored handle, website, and hotline cleanly across a high-contrast brand footer strip."
+      }
+    ],
+    "colors": [
+      { "name": "Page Brand Orange", "hex": "#F26500", "role": "Headline & Footer Bar" },
+      { "name": "Display Obsidian", "hex": "#0E1012", "role": "Smartwatch Frame" },
+      { "name": "Crisp White", "hex": "#FFFFFF", "role": "Canvas & Body Copy", "textDark": true },
+      { "name": "Neutral Stone", "hex": "#D8D6D1", "role": "Background Texture", "textDark": true }
+    ],
+    "typography": {
+      "display": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Bold Campaign Sans",
+        "weights": "700 / 800",
+        "sample": "Welcome to November!"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Clean UI Sans",
+        "weights": "400 / 500",
+        "sample": "May this new month bring fresh opportunities, financial growth and progress towards your investment goals."
+      },
+      "rationale": "Sharp sans weights ensure instant readability inside both Instagram 4:5 feeds and compressed WhatsApp shares."
+    },
+    "applications": [
+      "Monthly Campaign Creatives",
+      "4:5 Instagram Feed Posts",
+      "Corporate Regulatory Footers",
+      "LinkedIn Brand Updates",
+      "WhatsApp Broadcast Cards"
+    ],
+    "mockups": [
+      "Full 1080×1350 Behance creative",
+      "Monochrome readability test"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/brand-social-media-designs.jpg",
+        "alt": "Page Asset Management Limited social media post from Behance",
+        "caption": "Original 1080×1350 social media creative designed for Page Asset Management Limited.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/portfolio/brand-social-media-designs.jpg",
+        "alt": "Brand social design monochrome value check",
+        "caption": "Monochrome readability and hierarchy check ensuring crisp contrast.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "Delivered scroll-stopping, on-brand corporate social visuals that maintained regulatory rigor and elevated perceived brand polish.",
+      "metrics": [
+        { "value": "4:5", "label": "Optimized Instagram feed ratio" },
+        { "value": "1080px", "label": "Native crisp mobile resolution" },
+        { "value": "100%", "label": "Regulated brand guideline fidelity" }
+      ]
+    },
+    "software": ["Adobe Photoshop", "Adobe Illustrator", "Canva"],
+    "services": ["Social Media Design", "Photo Compositing", "Campaign Graphics"]
+  },
+  {
+    "slug": "social-media-designs",
+    "index": "10",
+    "title": "Social Media Designs",
+    "subtitle": "Promotional social media flyers and event visuals — featuring OJ_Pamilerin Studios.",
+    "categories": ["Social Media", "Marketing", "Campaigns"],
+    "year": "2022 — 2026",
+    "client": "OJ_Pamilerin Studios & Creative Clients",
+    "location": "Nigeria",
+    "role": "Graphic & Social Media Designer",
+    "duration": "Ongoing Collection",
+    "behanceUrl": "https://www.behance.net/gallery/143500395/Social-Media-Designs",
+    "coverImage": "/images/portfolio/social-media-designs.jpg",
+    "heroImage": "/images/portfolio/social-media-designs.jpg",
+    "imageBg": "#E6E4E0",
+    "imageFit": "poster",
+    "accentTone": "#E45A1A",
+    "featured": true,
+    "overview": "A rich collection of promotional flyers, photography booking creatives, and digital announcements. Highlighted by a clean portrait campaign for OJ_Pamilerin Studios combining subject cutout retouching, circular gallery insets, scannable QR booking integration, and bold typographic hierarchy.",
+    "challenge": "Promotional flyers must pack essential contact info, visual portfolio samples, and booking CTAs into a single vertical image without feeling crowded.",
+    "solution": "Structured editorial balance placing the primary portrait as hero, two circular secondary gallery windows on the right, clean orange contact badge, and an integrated scannable Instagram QR code.",
+    "designProcess": [
+      {
+        "phase": "01 · Retouch",
+        "title": "Clean Cutout & Gradient Depth",
+        "detail": "Masked hero photography cleanly over a soft neutral-to-charcoal studio gradient to ensure strong white text contrast."
+      },
+      {
+        "phase": "02 · Showcase",
+        "title": "Circular Portfolio Insets",
+        "detail": "Framed secondary wedding & bridal photos in crisp white-bordered circles adding depth and variety."
+      },
+      {
+        "phase": "03 · Action",
+        "title": "Instant Booking Footer",
+        "detail": "Paired bold phone & handle info with a custom Instagram QR code for immediate scan-to-book conversion."
+      }
+    ],
+    "colors": [
+      { "name": "Studio Accent Orange", "hex": "#E45A1A", "role": "CTA Highlight Block" },
+      { "name": "Soft Studio Gray", "hex": "#E6E4E0", "role": "Upper Backdrop", "textDark": true },
+      { "name": "Deep Charcoal", "hex": "#2E2E2E", "role": "Lower Contrast Gradient" },
+      { "name": "Pure White", "hex": "#FFFFFF", "role": "Headlines & Borders", "textDark": true }
+    ],
+    "typography": {
+      "display": {
+        "name": "Plus Jakarta Sans",
+        "classification": "Clean Promotional Sans",
+        "weights": "700 / 800",
+        "sample": "Let Us Document Your Beautiful Day For You"
+      },
+      "body": {
+        "name": "Inter",
+        "classification": "Clear Contact Sans",
+        "weights": "500 / 600",
+        "sample": "FOR BOOKINGS AND ENQUIRIES · @ojpstudios"
+      },
+      "rationale": "Strong high-contrast white type stays crisp over photographic portraits and compressed social previews."
+    },
+    "applications": [
+      "Photography Booking Flyers",
+      "Event & Service Promos",
+      "QR-Code Print & Social Cards",
+      "WhatsApp Status Graphics",
+      "Instagram Feed Promotions"
+    ],
+    "mockups": [
+      "Full Behance poster design",
+      "Monochrome contrast check"
+    ],
+    "gallery": [
+      {
+        "src": "/images/portfolio/social-media-designs.jpg",
+        "alt": "OJ_Pamilerin Studios promotional flyer from Behance",
+        "caption": "Original Behance promotional design created for OJ_Pamilerin Studios.",
+        "aspect": "wide",
+        "treatment": "normal"
+      },
+      {
+        "src": "/images/portfolio/social-media-designs.jpg",
+        "alt": "Social media flyer monochrome contrast check",
+        "caption": "Monochrome balance proof checking text legibility and subject separation.",
+        "aspect": "square",
+        "treatment": "monochrome"
+      }
+    ],
+    "results": {
+      "summary": "Clear, high-converting promotional flyers built to showcase client work cleanly while driving instant direct inquiries and social follows.",
+      "metrics": [
+        { "value": "QR", "label": "Instant scan-to-follow conversion" },
+        { "value": "3×", "label": "Balanced hero + inset showcase" },
+        { "value": "HD", "label": "Print & social-ready export quality" }
+      ]
+    },
+    "software": ["Adobe Photoshop", "Adobe Illustrator", "CorelDRAW"],
+    "services": ["Flyer Design", "Photo Cutout & Retouching", "Social Media Graphics", "QR Integration"]
+  }
+]
