@@ -6,7 +6,7 @@ import { allProjects, siteConfig } from "@/lib/projects";
 
 export function CVPrintClient() {
   return (
-    <div className="min-h-screen bg-[var(--bg)] px-5 pt-24 pb-16 text-[var(--fg)] md:px-10">
+    <div className="min-h-screen bg-[var(--bg)] px-5 pt-20 pb-10 text-[var(--fg)] md:px-10">
       <div className="mx-auto max-w-4xl">
         {/* Action bar (hidden when printing) */}
         <div className="no-print mb-8 flex flex-wrap items-center justify-between gap-4">

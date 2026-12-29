@@ -107,7 +107,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg)] py-24 md:py-36"
+      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg)] py-14 md:py-20"
     >
       {/* Colorful Ambient Aurora */}
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
@@ -117,7 +117,7 @@ export function ContactSection() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#FF5A2A]" />
             (08) Contact
@@ -125,7 +125,7 @@ export function ContactSection() {
           <span>Available for Freelance &amp; Full-time</span>
         </div>
 
-        <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Left: Joyful Portrait + Massive Editorial CTA & Action Pills */}
           <div className="flex flex-col justify-between gap-10 lg:col-span-6">
             <div>

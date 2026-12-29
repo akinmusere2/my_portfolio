@@ -46,7 +46,7 @@ export function HeroSection() {
       id="hero"
       ref={sectionRef}
       onMouseMove={handleMouseMove}
-      className="editorial-grid-bg relative flex min-h-screen flex-col justify-between overflow-hidden pt-28 pb-8 md:pt-32 md:pb-12"
+      className="editorial-grid-bg relative flex min-h-screen flex-col justify-between overflow-hidden pt-24 pb-6 md:pt-26 md:pb-8"
     >
       {/* Vibrant Drifting Aurora Mesh Blobs */}
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
@@ -60,7 +60,7 @@ export function HeroSection() {
       <HeroWebGLCanvas />
 
       {/* Main Content Grid */}
-      <div className="relative z-10 mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 items-center gap-12 px-5 md:px-10 lg:grid-cols-12 lg:gap-10">
+      <div className="relative z-10 mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 items-center gap-10 px-5 md:px-10 lg:grid-cols-12 lg:gap-8">
         {/* Left Editorial Typography */}
         <div className="lg:col-span-7 xl:col-span-7">
           {/* Colorful Availability Badge */}
@@ -275,7 +275,7 @@ export function HeroSection() {
       </div>
 
       {/* Bottom Scroll Indicator Bar */}
-      <div className="relative z-10 mx-auto mt-12 flex w-full max-w-[1440px] items-center justify-between px-5 md:mt-10 md:px-10">
+      <div className="relative z-10 mx-auto mt-7 flex w-full max-w-[1440px] items-center justify-between px-5 md:mt-8 md:px-10">
         <button
           onClick={() => scrollToId("about")}
           onMouseEnter={() => setCursor("pointer")}

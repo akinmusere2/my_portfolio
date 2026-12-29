@@ -21,7 +21,7 @@ export function SkillsSection() {
   return (
     <section
       id="skills"
-      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg)] py-24 md:py-36"
+      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg)] py-14 md:py-20"
     >
       <div
         className="pointer-events-none absolute top-24 left-[15%] h-[380px] w-[380px] rounded-full bg-[#10B981]/10 blur-[110px]"
@@ -29,7 +29,7 @@ export function SkillsSection() {
       />
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#10B981]" />
             (05) Craft &amp; Toolkit
@@ -37,7 +37,7 @@ export function SkillsSection() {
           <span>Disciplines &amp; Software</span>
         </div>
 
-        <div className="mb-16 grid grid-cols-1 items-end gap-10 lg:grid-cols-12">
+        <div className="mb-10 grid grid-cols-1 items-end gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <SplitHeading
               as="h2"
@@ -73,7 +73,7 @@ export function SkillsSection() {
           </Reveal>
         </div>
 
-        <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Left: Colorful Core Disciplines Progress Bars */}
           <div className="space-y-6 lg:col-span-6">
             <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--fg-muted)]">

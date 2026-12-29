@@ -54,7 +54,7 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg)] py-24 md:py-36"
+      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg)] py-14 md:py-20"
     >
       {/* Subtle colorful glow */}
       <div
@@ -68,7 +68,7 @@ export function AboutSection() {
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-5 md:px-10">
         {/* Top Eyebrow */}
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#FF5A2A]" />
             (01) About Me
@@ -77,7 +77,7 @@ export function AboutSection() {
         </div>
 
         {/* Main Asymmetric Layout */}
-        <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Sticky Editorial Headline + Main Portrait */}
           <div className="lg:col-span-5">
             <div className="space-y-8 lg:sticky lg:top-28">
@@ -124,7 +124,7 @@ export function AboutSection() {
           </div>
 
           {/* Right Narrative + Secondary Studio Portrait Pair + Philosophy Cards */}
-          <div className="space-y-12 lg:col-span-7">
+          <div className="space-y-8 lg:col-span-7">
             <div className="space-y-6">
               {siteConfig.aboutStory.map((paragraph, i) => (
                 <Reveal key={i} delay={i * 0.08}>
@@ -207,7 +207,7 @@ export function AboutSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-20 grid grid-cols-2 gap-4 md:mt-28 md:grid-cols-5"
+          className="mt-12 grid grid-cols-2 gap-4 md:mt-14 md:grid-cols-5"
         >
           {siteConfig.stats.map((stat, idx) => {
             const accent = statAccents[idx % statAccents.length];

@@ -202,7 +202,7 @@ export function ProjectCaseStudyClient({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-      className="min-h-screen bg-[var(--bg)] pt-28 pb-16 md:pt-32"
+      className="min-h-screen bg-[var(--bg)] pt-24 pb-12 md:pt-26"
     >
       {/* Top Breadcrumb Bar */}
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
@@ -268,7 +268,7 @@ export function ProjectCaseStudyClient({
         </header>
 
         {/* Full-bleed / Framed Parallax Hero Image */}
-        <div className="mb-14 space-y-3">
+        <div className="mb-9 space-y-3">
           <div
             ref={heroWrapRef}
             onClick={() => {
@@ -347,7 +347,7 @@ export function ProjectCaseStudyClient({
         </div>
 
         {/* Metadata Strip */}
-        <div className="mb-20 grid grid-cols-2 gap-6 border-t border-b border-[var(--border)] py-8 md:grid-cols-5">
+        <div className="mb-11 grid grid-cols-2 gap-5 border-t border-b border-[var(--border)] py-6 md:grid-cols-5">
           {[
             { label: "Client", value: project.client },
             { label: "Role", value: project.role },
@@ -406,7 +406,7 @@ export function ProjectCaseStudyClient({
           </aside>
 
           {/* Main Case Study Narrative */}
-          <div className="space-y-24 lg:col-span-9">
+          <div className="space-y-14 lg:col-span-9">
             {/* Overview */}
             <section id="overview" className="scroll-mt-28">
               <Reveal>
@@ -889,7 +889,7 @@ export function ProjectCaseStudyClient({
         {/* Next / Previous Project Switcher */}
         <nav
           aria-label="Adjacent projects"
-          className="mt-24 grid grid-cols-1 gap-5 border-t border-[var(--border)] pt-12 md:grid-cols-2"
+          className="mt-14 grid grid-cols-1 gap-5 border-t border-[var(--border)] pt-8 md:grid-cols-2"
         >
           <Link
             href={`/projects/${prev.slug}`}

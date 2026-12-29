@@ -13,10 +13,10 @@ export function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="marquee-wrapper relative overflow-hidden bg-[var(--bg)] py-24 md:py-36"
+      className="marquee-wrapper relative overflow-hidden bg-[var(--bg)] py-14 md:py-20"
     >
-      <div className="mx-auto mb-14 max-w-[1440px] px-5 md:px-10">
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+      <div className="mx-auto mb-8 max-w-[1440px] px-5 md:px-10">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#E11D48]" />
             (06) Voices

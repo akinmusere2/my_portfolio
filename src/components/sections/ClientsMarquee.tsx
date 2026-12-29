@@ -13,9 +13,9 @@ export function ClientsMarquee() {
   return (
     <section
       aria-label="Selected clients"
-      className="marquee-wrapper relative overflow-hidden border-t border-b border-[var(--border)] bg-[var(--bg-subtle)]/40 py-16 md:py-24"
+      className="marquee-wrapper relative overflow-hidden border-t border-b border-[var(--border)] bg-[var(--bg-subtle)]/40 py-11 md:py-14"
     >
-      <div className="mx-auto mb-10 max-w-[1440px] px-5 md:px-10">
+      <div className="mx-auto mb-6 max-w-[1440px] px-5 md:px-10">
         <div className="flex items-center justify-between font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span>Trusted By Ambitious Brands</span>
           <span>Original Client Logos</span>

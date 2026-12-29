@@ -34,10 +34,10 @@ export function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-24 md:py-36"
+      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-14 md:py-20"
     >
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#FF5A2A]" />
             (03) Selected Work
@@ -46,7 +46,7 @@ export function ProjectsSection() {
         </div>
 
         {/* Heading + View Toggle */}
-        <div className="mb-12 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+        <div className="mb-8 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SplitHeading
             as="h2"
             className="font-display text-[clamp(2.4rem,5.2vw,5rem)] leading-[0.96] font-semibold tracking-[-0.045em]"
@@ -96,7 +96,7 @@ export function ProjectsSection() {
         </div>
 
         {/* Animated Category Filters */}
-        <div className="mb-12 flex flex-wrap gap-2">
+        <div className="mb-8 flex flex-wrap gap-2">
           {projectCategories.map((category) => {
             const active = activeCategory === category;
             const count =
@@ -138,7 +138,7 @@ export function ProjectsSection() {
         {viewMode === "grid" ? (
           <motion.div
             layout
-            className="grid grid-cols-1 gap-x-8 gap-y-14 md:grid-cols-2"
+            className="grid grid-cols-1 gap-x-7 gap-y-9 md:grid-cols-2"
           >
             <AnimatePresence mode="popLayout">
               {filtered.map((project, idx) => {

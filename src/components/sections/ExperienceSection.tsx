@@ -17,10 +17,10 @@ export function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="relative border-t border-[var(--border)] bg-[var(--bg-subtle)]/40 py-24 md:py-36"
+      className="relative border-t border-[var(--border)] bg-[var(--bg-subtle)]/40 py-14 md:py-20"
     >
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#F59E0B]" />
             (07) Journey
@@ -28,7 +28,7 @@ export function ExperienceSection() {
           <span>Experience &amp; Education</span>
         </div>
 
-        <div className="mb-16">
+        <div className="mb-9">
           <SplitHeading
             as="h2"
             className="font-display text-[clamp(2.2rem,4.5vw,4.2rem)] leading-[0.98] font-semibold tracking-[-0.04em]"
@@ -50,7 +50,7 @@ export function ExperienceSection() {
             className="bg-accent-gradient absolute top-2 bottom-2 left-1.5 w-[3px] rounded-full md:left-2.5"
           />
 
-          <div className="space-y-10">
+          <div className="space-y-6">
             {siteConfig.experience.map((item, idx) => (
               <Reveal key={item.id} delay={idx * 0.06}>
                 <div className="relative rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 transition-colors duration-400 hover:border-[var(--border-strong)] md:p-9">

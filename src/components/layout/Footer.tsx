@@ -38,10 +38,10 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative border-t border-[var(--border)] bg-[var(--bg)] pt-16 pb-10">
+    <footer className="relative border-t border-[var(--border)] bg-[var(--bg)] pt-11 pb-8">
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
         {/* Top Row: Animated Signature + Meta */}
-        <div className="flex flex-col justify-between gap-10 border-b border-[var(--border)] pb-14 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-8 border-b border-[var(--border)] pb-9 md:flex-row md:items-end">
           <div className="space-y-4">
             <p className="font-mono text-[11px] tracking-[0.2em] uppercase text-[var(--fg-muted)]">
               Crafted with intent in Ibadan, Nigeria

@@ -142,7 +142,7 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg-subtle)]/55 py-24 md:py-36"
+      className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg-subtle)]/55 py-14 md:py-20"
     >
       <div
         className="pointer-events-none absolute top-12 right-[10%] h-[360px] w-[360px] rounded-full bg-[#7C3AED]/10 blur-[110px]"
@@ -150,7 +150,7 @@ export function ServicesSection() {
       />
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-5 md:px-10">
-        <div className="mb-12 flex items-center justify-between border-b border-[var(--border)] pb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+        <div className="mb-7 flex items-center justify-between border-b border-[var(--border)] pb-3.5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#2548FF]" />
             (02) Services
@@ -158,7 +158,7 @@ export function ServicesSection() {
           <span>Capabilities &amp; Craft</span>
         </div>
 
-        <div className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <SplitHeading
             as="h2"
             className="font-display text-[clamp(2.3rem,4.8vw,4.6rem)] leading-[0.98] font-semibold tracking-[-0.04em]"
