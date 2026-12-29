@@ -6,7 +6,6 @@ import { AnimatePresence, motion, useScroll, useTransform } from "framer-motion"
 import {
   ArrowLeft,
   ArrowRight,
-  ArrowUpRight,
   Check,
   ChevronLeft,
   ChevronRight,
@@ -16,6 +15,7 @@ import {
   ZoomIn,
   ZoomOut,
 } from "lucide-react";
+import { FaBehance } from "react-icons/fa6";
 import type { Project, ProjectGalleryItem } from "@/types/portfolio";
 import { useApp } from "@/components/providers/AppProviders";
 import { Reveal } from "@/components/motion/RevealText";
@@ -219,8 +219,8 @@ export function ProjectCaseStudyClient({
               onMouseLeave={resetCursor}
               className="flex items-center gap-1.5 rounded-full border border-[var(--border-strong)] px-3.5 py-1.5 font-mono text-[10px] tracking-[0.14em] uppercase transition-colors hover:bg-[var(--fg)] hover:text-[var(--bg)]"
             >
+              <FaBehance className="h-3.5 w-3.5" />
               <span>Behance</span>
-              <ArrowUpRight className="h-3 w-3" />
             </a>
           </div>
         </div>
@@ -555,9 +555,17 @@ export function ProjectCaseStudyClient({
             {/* Applications & Gallery Lightbox */}
             <section id="gallery" className="scroll-mt-28 space-y-8">
               <Reveal>
-                <p className="mb-5 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                  05 / Applications &amp; Mockup Gallery
-                </p>
+                <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                  <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                    05 / Applications &amp; Behance Gallery ({project.gallery.length}{" "}
+                    {project.gallery.length === 1 ? "Image" : "Images"})
+                  </p>
+                  {project.gallery.length > 24 && (
+                    <span className="rounded-full bg-[var(--bg-subtle)] px-3 py-1 font-mono text-[10px] tracking-wider text-[var(--fg-muted)]">
+                      Grid View · Click any image to expand
+                    </span>
+                  )}
+                </div>
                 <div className="mb-8 flex flex-wrap gap-2">
                   {project.applications.map((app) => (
                     <span
@@ -570,57 +578,86 @@ export function ProjectCaseStudyClient({
                 </div>
               </Reveal>
 
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                {project.gallery.map((item, idx) => {
-                  const isCustomSlide = item.src.includes(`/images/portfolio/${project.slug}/`);
-                  return (
-                    <Reveal
+              {project.gallery.length > 24 ? (
+                /* Responsive 3-column gallery grid for huge social media archives (120+ / 327+ slides) */
+                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+                  {project.gallery.map((item, idx) => (
+                    <button
                       key={`${item.src}-${idx}`}
-                      delay={Math.min(idx * 0.05, 0.2)}
-                      className={item.aspect === "wide" || isCustomSlide ? "md:col-span-2" : ""}
+                      onClick={() => {
+                        setLightboxIdx(idx);
+                        playUiSound("open");
+                      }}
+                      onMouseEnter={() => setCursor("view", "OPEN")}
+                      onMouseLeave={resetCursor}
+                      className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--bg-subtle)] text-left"
                     >
-                      <button
-                        onClick={() => {
-                          setLightboxIdx(idx);
-                          playUiSound("open");
-                        }}
-                        onMouseEnter={() => setCursor("view", "LIGHTBOX")}
-                        onMouseLeave={resetCursor}
-                        className="group block w-full text-left"
+                      <img
+                        src={item.src}
+                        alt={item.alt}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      <span className="absolute bottom-2.5 left-2.5 rounded-full bg-black/60 px-2 py-0.5 font-mono text-[9px] text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100">
+                        #{String(idx + 1).padStart(3, "0")}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                /* Classic full-width Behance-style stacked presentation */
+                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                  {project.gallery.map((item, idx) => {
+                    const isCustomSlide = item.src.includes(`/images/portfolio/${project.slug}/`);
+                    return (
+                      <Reveal
+                        key={`${item.src}-${idx}`}
+                        delay={Math.min(idx * 0.04, 0.16)}
+                        className={item.aspect === "wide" || isCustomSlide ? "md:col-span-2" : ""}
                       >
-                        <div
-                          style={{ backgroundColor: isCustomSlide ? "var(--bg-elevated)" : project.imageBg || "var(--bg-subtle)" }}
-                          className={`flex items-center justify-center overflow-hidden rounded-[22px] border border-[var(--border)] ${
-                            isCustomSlide
-                              ? ""
-                              : item.aspect === "wide"
-                              ? "aspect-[16/9]"
-                              : "aspect-square"
-                          } ${
-                            !isCustomSlide && (project.imageFit === "contain" || project.imageFit === "poster")
-                              ? "p-8 md:p-12"
-                              : ""
-                          }`}
+                        <button
+                          onClick={() => {
+                            setLightboxIdx(idx);
+                            playUiSound("open");
+                          }}
+                          onMouseEnter={() => setCursor("view", "LIGHTBOX")}
+                          onMouseLeave={resetCursor}
+                          className="group block w-full text-left"
                         >
-                          <img
-                            src={item.src}
-                            alt={item.alt}
-                            loading="lazy"
-                            className={`transition-transform duration-700 group-hover:scale-[1.02] ${
+                          <div
+                            style={{ backgroundColor: isCustomSlide ? "var(--bg-elevated)" : project.imageBg || "var(--bg-subtle)" }}
+                            className={`flex items-center justify-center overflow-hidden rounded-[22px] border border-[var(--border)] ${
                               isCustomSlide
-                                ? "h-auto w-full object-contain"
-                                : project.imageFit === "contain" || project.imageFit === "poster"
-                                ? "h-full w-full object-contain"
-                                : "h-full w-full object-cover"
-                            } ${getTreatmentClass(item.treatment)}`}
-                          />
-                        </div>
-                        <p className="mt-3 text-xs text-[var(--fg-muted)]">{item.caption}</p>
-                      </button>
-                    </Reveal>
-                  );
-                })}
-              </div>
+                                ? ""
+                                : item.aspect === "wide"
+                                ? "aspect-[16/9]"
+                                : "aspect-square"
+                            } ${
+                              !isCustomSlide && (project.imageFit === "contain" || project.imageFit === "poster")
+                                ? "p-8 md:p-12"
+                                : ""
+                            }`}
+                          >
+                            <img
+                              src={item.src}
+                              alt={item.alt}
+                              loading="lazy"
+                              className={`transition-transform duration-700 group-hover:scale-[1.02] ${
+                                isCustomSlide
+                                  ? "h-auto w-full object-contain"
+                                  : project.imageFit === "contain" || project.imageFit === "poster"
+                                  ? "h-full w-full object-contain"
+                                  : "h-full w-full object-cover"
+                              } ${getTreatmentClass(item.treatment)}`}
+                            />
+                          </div>
+                          <p className="mt-3 text-xs text-[var(--fg-muted)]">{item.caption}</p>
+                        </button>
+                      </Reveal>
+                    );
+                  })}
+                </div>
+              )}
             </section>
 
             {/* Final Results */}

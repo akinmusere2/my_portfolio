@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Command, Menu, Moon, Sun, Volume2, VolumeX, X, ArrowUpRight } from "lucide-react";
+import { FaBehance, FaLinkedinIn } from "react-icons/fa6";
 import { useApp } from "@/components/providers/AppProviders";
 import { siteConfig } from "@/lib/projects";
 import { MagneticButton } from "@/components/motion/MagneticButton";
@@ -223,11 +224,23 @@ export function Navbar() {
             <div className="flex items-center justify-between text-xs text-[var(--fg-muted)]">
               <span>{siteConfig.location}</span>
               <div className="flex gap-4">
-                <a href={siteConfig.behanceUrl} target="_blank" rel="noreferrer" className="underline">
-                  Behance
+                <a
+                  href={siteConfig.behanceUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 hover:text-[#1769FF]"
+                >
+                  <FaBehance className="h-3.5 w-3.5" />
+                  <span>Behance</span>
                 </a>
-                <a href={siteConfig.linkedinUrl} target="_blank" rel="noreferrer" className="underline">
-                  LinkedIn
+                <a
+                  href={siteConfig.linkedinUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 hover:text-[#0A66C2]"
+                >
+                  <FaLinkedinIn className="h-3.5 w-3.5" />
+                  <span>LinkedIn</span>
                 </a>
               </div>
             </div>
