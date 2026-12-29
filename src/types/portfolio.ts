@@ -46,6 +46,7 @@ export interface ProjectGalleryGroup {
   accent: string;
   start: number; // 1-indexed inclusive
   end: number;   // 1-indexed inclusive
+  colors?: ProjectColor[];
 }
 
 export interface ProjectProcessStep {

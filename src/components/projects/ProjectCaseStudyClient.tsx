@@ -179,14 +179,23 @@ export function ProjectCaseStudyClient({
     return () => window.removeEventListener("keydown", onKey);
   }, [lightboxIdx, project.gallery.length]);
 
-  const sections = [
-    { id: "overview", label: "Overview" },
-    { id: "challenge", label: "Challenge & Solution" },
-    { id: "process", label: "Design Process" },
-    { id: "palette", label: "Color & Type" },
-    { id: "gallery", label: "Applications & Gallery" },
-    { id: "results", label: "Final Results" },
-  ];
+  const isBrandSocial = project.slug === "brand-social-media-designs";
+
+  const sections = isBrandSocial
+    ? [
+        { id: "overview", label: "Overview" },
+        { id: "palette", label: "Client Color Systems" },
+        { id: "gallery", label: "Applications & Gallery" },
+        { id: "results", label: "Final Results" },
+      ]
+    : [
+        { id: "overview", label: "Overview" },
+        { id: "challenge", label: "Challenge & Solution" },
+        { id: "process", label: "Design Process" },
+        { id: "palette", label: "Color & Type" },
+        { id: "gallery", label: "Applications & Gallery" },
+        { id: "results", label: "Final Results" },
+      ];
 
   return (
     <motion.article
@@ -411,28 +420,30 @@ export function ProjectCaseStudyClient({
             </section>
 
             {/* Challenge & Solution */}
-            <section id="challenge" className="scroll-mt-28 grid grid-cols-1 gap-6 md:grid-cols-2">
-              <Reveal>
-                <div className="h-full rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 md:p-8">
-                  <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--fg-muted)]">
-                    02A / The Challenge
-                  </p>
-                  <p className="mt-4 text-sm leading-[1.8] text-[var(--fg-muted)] md:text-base">
-                    {project.challenge}
-                  </p>
-                </div>
-              </Reveal>
-              <Reveal delay={0.1}>
-                <div className="h-full rounded-3xl border border-[var(--border-strong)] bg-[var(--bg-subtle)]/70 p-7 md:p-8">
-                  <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--fg)]">
-                    02B / The Solution
-                  </p>
-                  <p className="mt-4 text-sm leading-[1.8] text-[var(--fg)]/85 md:text-base">
-                    {project.solution}
-                  </p>
-                </div>
-              </Reveal>
-            </section>
+            {!isBrandSocial && (
+              <section id="challenge" className="scroll-mt-28 grid grid-cols-1 gap-6 md:grid-cols-2">
+                <Reveal>
+                  <div className="h-full rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 md:p-8">
+                    <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--fg-muted)]">
+                      02A / The Challenge
+                    </p>
+                    <p className="mt-4 text-sm leading-[1.8] text-[var(--fg-muted)] md:text-base">
+                      {project.challenge}
+                    </p>
+                  </div>
+                </Reveal>
+                <Reveal delay={0.1}>
+                  <div className="h-full rounded-3xl border border-[var(--border-strong)] bg-[var(--bg-subtle)]/70 p-7 md:p-8">
+                    <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--fg)]">
+                      02B / The Solution
+                    </p>
+                    <p className="mt-4 text-sm leading-[1.8] text-[var(--fg)]/85 md:text-base">
+                      {project.solution}
+                    </p>
+                  </div>
+                </Reveal>
+              </section>
+            )}
 
             {/* Optional Before / After Slider */}
             {project.hasBeforeAfter && project.beforeAfter && (
@@ -447,110 +458,189 @@ export function ProjectCaseStudyClient({
             )}
 
             {/* Design Process */}
-            <section id="process" className="scroll-mt-28">
-              <Reveal>
-                <p className="mb-7 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                  03 / Design Process
-                </p>
-                <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
-                  {project.designProcess.map((step) => (
-                    <div
-                      key={step.phase}
-                      className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6"
-                    >
-                      <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--fg-muted)]">
-                        {step.phase}
-                      </span>
-                      <h3 className="mt-3 font-display text-xl font-semibold tracking-tight">
-                        {step.title}
-                      </h3>
-                      <p className="mt-2.5 text-sm leading-relaxed text-[var(--fg-muted)]">
-                        {step.detail}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </Reveal>
-            </section>
+            {!isBrandSocial && (
+              <section id="process" className="scroll-mt-28">
+                <Reveal>
+                  <p className="mb-7 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                    03 / Design Process
+                  </p>
+                  <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+                    {project.designProcess.map((step) => (
+                      <div
+                        key={step.phase}
+                        className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6"
+                      >
+                        <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--fg-muted)]">
+                          {step.phase}
+                        </span>
+                        <h3 className="mt-3 font-display text-xl font-semibold tracking-tight">
+                          {step.title}
+                        </h3>
+                        <p className="mt-2.5 text-sm leading-relaxed text-[var(--fg-muted)]">
+                          {step.detail}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </Reveal>
+              </section>
+            )}
 
             {/* Color Palette & Typography */}
             <section id="palette" className="scroll-mt-28 space-y-12">
-              <Reveal>
-                <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                  04 / Color Architecture (Click to Copy)
-                </p>
-                <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-                  {project.colors.map((color) => {
-                    const isCopied = copiedHex === color.hex;
-                    return (
-                      <button
-                        key={color.hex}
-                        onClick={() => handleCopyHex(color.hex)}
-                        onMouseEnter={() => setCursor("pointer")}
-                        onMouseLeave={resetCursor}
-                        style={{ backgroundColor: color.hex }}
-                        className={`group flex h-44 flex-col justify-between rounded-2xl border border-black/10 p-5 text-left transition-transform duration-300 hover:-translate-y-1 ${
-                          color.textDark ? "text-black" : "text-white"
-                        }`}
-                      >
-                        <div className="flex items-center justify-between">
-                          <span className="font-mono text-[10px] uppercase tracking-wider opacity-75">
-                            {color.role}
+              {isBrandSocial && project.galleryGroups ? (
+                <Reveal>
+                  <p className="mb-8 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                    02 / Client Color Systems (Click any swatch to copy)
+                  </p>
+                  <div className="space-y-8">
+                    {project.galleryGroups.map((group, gIdx) =>
+                      group.colors ? (
+                        <div
+                          key={group.id}
+                          className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6 md:p-7"
+                        >
+                          <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                            <div className="flex items-center gap-3">
+                              <span
+                                style={{ backgroundColor: group.accent }}
+                                className="h-3 w-3 rounded-full"
+                              />
+                              <div>
+                                <h3 className="font-display text-lg font-semibold tracking-tight md:text-xl">
+                                  {group.title}
+                                </h3>
+                                <p className="font-mono text-[10px] tracking-[0.14em] uppercase text-[var(--fg-muted)]">
+                                  Brand 0{gIdx + 1} · {group.sector}
+                                </p>
+                              </div>
+                            </div>
+                            <a
+                              href={`#client-${group.id}`}
+                              onClick={() => setActiveGroup(group.id)}
+                              className="editorial-link font-mono text-[10px] tracking-[0.16em] uppercase text-[var(--fg-muted)] hover:text-[var(--fg)]"
+                            >
+                              View Designs ↓
+                            </a>
+                          </div>
+
+                          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                            {group.colors.map((color) => {
+                              const isCopied = copiedHex === color.hex;
+                              return (
+                                <button
+                                  key={`${group.id}-${color.hex}`}
+                                  onClick={() => handleCopyHex(color.hex)}
+                                  onMouseEnter={() => setCursor("pointer")}
+                                  onMouseLeave={resetCursor}
+                                  style={{ backgroundColor: color.hex }}
+                                  className={`group flex h-32 flex-col justify-between rounded-2xl border border-black/10 p-4 text-left transition-transform duration-300 hover:-translate-y-1 ${
+                                    color.textDark ? "text-black" : "text-white"
+                                  }`}
+                                >
+                                  <div className="flex items-center justify-between">
+                                    <span className="font-mono text-[9px] uppercase tracking-wider opacity-75">
+                                      {color.role}
+                                    </span>
+                                    {isCopied ? (
+                                      <Check className="h-3.5 w-3.5" />
+                                    ) : (
+                                      <Copy className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-80" />
+                                    )}
+                                  </div>
+                                  <div>
+                                    <p className="font-display text-sm font-semibold">{color.name}</p>
+                                    <p className="font-mono text-[11px] uppercase opacity-80">{color.hex}</p>
+                                  </div>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      ) : null
+                    )}
+                  </div>
+                </Reveal>
+              ) : (
+                <>
+                  <Reveal>
+                    <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                      04 / Color Architecture (Click to Copy)
+                    </p>
+                    <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+                      {project.colors.map((color) => {
+                        const isCopied = copiedHex === color.hex;
+                        return (
+                          <button
+                            key={color.hex}
+                            onClick={() => handleCopyHex(color.hex)}
+                            onMouseEnter={() => setCursor("pointer")}
+                            onMouseLeave={resetCursor}
+                            style={{ backgroundColor: color.hex }}
+                            className={`group flex h-44 flex-col justify-between rounded-2xl border border-black/10 p-5 text-left transition-transform duration-300 hover:-translate-y-1 ${
+                              color.textDark ? "text-black" : "text-white"
+                            }`}
+                          >
+                            <div className="flex items-center justify-between">
+                              <span className="font-mono text-[10px] uppercase tracking-wider opacity-75">
+                                {color.role}
+                              </span>
+                              {isCopied ? (
+                                <Check className="h-3.5 w-3.5" />
+                              ) : (
+                                <Copy className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-80" />
+                              )}
+                            </div>
+                            <div>
+                              <p className="font-display text-base font-semibold">{color.name}</p>
+                              <p className="font-mono text-xs uppercase opacity-80">{color.hex}</p>
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </Reveal>
+
+                  {/* Typography Specimen */}
+                  <Reveal delay={0.08}>
+                    <div className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 md:p-10">
+                      <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                        Typography System
+                      </p>
+                      <div className="grid grid-cols-1 gap-8 border-b border-[var(--border)] pb-8 md:grid-cols-2">
+                        <div>
+                          <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
+                            Display · {project.typography.display.name} ({project.typography.display.weights})
                           </span>
-                          {isCopied ? (
-                            <Check className="h-3.5 w-3.5" />
-                          ) : (
-                            <Copy className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-80" />
-                          )}
+                          <p
+                            className={`mt-3 text-4xl leading-tight md:text-5xl ${
+                              project.typography.display.name.includes("Serif")
+                                ? "font-serif italic"
+                                : "font-display font-semibold tracking-[-0.04em]"
+                            }`}
+                          >
+                            {project.typography.display.sample}
+                          </p>
                         </div>
                         <div>
-                          <p className="font-display text-base font-semibold">{color.name}</p>
-                          <p className="font-mono text-xs uppercase opacity-80">{color.hex}</p>
+                          <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
+                            Body · {project.typography.body.name} ({project.typography.body.weights})
+                          </span>
+                          <p className="mt-3 text-base leading-relaxed text-[var(--fg)]/85 md:text-lg">
+                            {project.typography.body.sample}
+                          </p>
+                          <p className="mt-4 font-mono text-xs tracking-widest text-[var(--fg-muted)]">
+                            Aa Bb Cc Dd Ee Ff Gg 0123456789
+                          </p>
                         </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              </Reveal>
-
-              {/* Typography Specimen */}
-              <Reveal delay={0.08}>
-                <div className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 md:p-10">
-                  <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    Typography System
-                  </p>
-                  <div className="grid grid-cols-1 gap-8 border-b border-[var(--border)] pb-8 md:grid-cols-2">
-                    <div>
-                      <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
-                        Display · {project.typography.display.name} ({project.typography.display.weights})
-                      </span>
-                      <p
-                        className={`mt-3 text-4xl leading-tight md:text-5xl ${
-                          project.typography.display.name.includes("Serif")
-                            ? "font-serif italic"
-                            : "font-display font-semibold tracking-[-0.04em]"
-                        }`}
-                      >
-                        {project.typography.display.sample}
+                      </div>
+                      <p className="mt-5 text-sm text-[var(--fg-muted)]">
+                        {project.typography.rationale}
                       </p>
                     </div>
-                    <div>
-                      <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
-                        Body · {project.typography.body.name} ({project.typography.body.weights})
-                      </span>
-                      <p className="mt-3 text-base leading-relaxed text-[var(--fg)]/85 md:text-lg">
-                        {project.typography.body.sample}
-                      </p>
-                      <p className="mt-4 font-mono text-xs tracking-widest text-[var(--fg-muted)]">
-                        Aa Bb Cc Dd Ee Ff Gg 0123456789
-                      </p>
-                    </div>
-                  </div>
-                  <p className="mt-5 text-sm text-[var(--fg-muted)]">
-                    {project.typography.rationale}
-                  </p>
-                </div>
-              </Reveal>
+                  </Reveal>
+                </>
+              )}
             </section>
 
             {/* Applications & Gallery Lightbox */}
@@ -558,7 +648,7 @@ export function ProjectCaseStudyClient({
               <Reveal>
                 <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                   <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    05 / Applications &amp; Behance Gallery ({project.gallery.length}{" "}
+                    {isBrandSocial ? "03" : "05"} / Applications &amp; Behance Gallery ({project.gallery.length}{" "}
                     {project.gallery.length === 1 ? "Image" : "Images"})
                   </p>
                   {project.gallery.length > 24 && (
@@ -774,7 +864,7 @@ export function ProjectCaseStudyClient({
               <Reveal>
                 <div className="rounded-[28px] border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-8 md:p-12">
                   <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    06 / Final Results
+                    {isBrandSocial ? "04" : "06"} / Final Results
                   </p>
                   <p className="mt-4 max-w-2xl font-serif text-2xl italic leading-snug text-[var(--fg)] md:text-3xl">
                     {project.results.summary}

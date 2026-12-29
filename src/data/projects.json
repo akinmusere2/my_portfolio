@@ -868,7 +868,13 @@
         "sector": "Financial & Investment Management",
         "accent": "#F26500",
         "start": 1,
-        "end": 84
+        "end": 84,
+        "colors": [
+          { "name": "Page Orange", "hex": "#F26500", "role": "Primary Accent & Footer" },
+          { "name": "Obsidian Slate", "hex": "#0E1012", "role": "Headlines & Hardware" },
+          { "name": "Crisp White", "hex": "#FFFFFF", "role": "Primary Canvas", "textDark": true },
+          { "name": "Neutral Stone", "hex": "#D8D6D1", "role": "Subtle Backdrop", "textDark": true }
+        ]
       },
       {
         "id": "royal-prince-meat-depot",
@@ -876,7 +882,13 @@
         "sector": "Fresh Meat & Retail Butchery",
         "accent": "#E11D2A",
         "start": 85,
-        "end": 163
+        "end": 163,
+        "colors": [
+          { "name": "Butcher Red", "hex": "#E11D2A", "role": "Primary Brand & Footer" },
+          { "name": "Fresh Leaf Green", "hex": "#72B626", "role": "No Preservatives Badge" },
+          { "name": "Warm Cream", "hex": "#FFF9EC", "role": "Editorial Curve Surface", "textDark": true },
+          { "name": "Charcoal Ink", "hex": "#1C1917", "role": "Body Copy" }
+        ]
       },
       {
         "id": "united-wellness-pharmacy",
@@ -884,7 +896,13 @@
         "sector": "Healthcare & Pharmacy",
         "accent": "#16A34A",
         "start": 164,
-        "end": 256
+        "end": 256,
+        "colors": [
+          { "name": "Wellness Green", "hex": "#22C55E", "role": "Primary Highlight Block" },
+          { "name": "Deep Forest", "hex": "#0F3F26", "role": "Headlines & Contact Bar" },
+          { "name": "Clinical White", "hex": "#FFFFFF", "role": "Clean Canvas", "textDark": true },
+          { "name": "Mint Mist", "hex": "#E6F4EC", "role": "Soft Background Tint", "textDark": true }
+        ]
       },
       {
         "id": "spb-skincare",
@@ -892,7 +910,13 @@
         "sector": "Beauty & Skincare",
         "accent": "#0F3D35",
         "start": 257,
-        "end": 291
+        "end": 291,
+        "colors": [
+          { "name": "Botanical Teal", "hex": "#0F3D35", "role": "Primary Deep Surface" },
+          { "name": "Warm Champagne", "hex": "#D4AF6A", "role": "Luxury Accent & Links", "textDark": true },
+          { "name": "Pure White", "hex": "#FFFFFF", "role": "Typography & Cards", "textDark": true },
+          { "name": "Espresso Bronze", "hex": "#5C4033", "role": "Warm Skin Harmony" }
+        ]
       },
       {
         "id": "everything-logistics",
@@ -900,7 +924,13 @@
         "sector": "Logistics & Delivery",
         "accent": "#DC143C",
         "start": 292,
-        "end": 311
+        "end": 311,
+        "colors": [
+          { "name": "Express Crimson", "hex": "#DC143C", "role": "Primary Brand & Footer" },
+          { "name": "Jet Black", "hex": "#111111", "role": "Strong Headlines" },
+          { "name": "Pure White", "hex": "#FFFFFF", "role": "Clean Background", "textDark": true },
+          { "name": "Cool Silver", "hex": "#F3F4F6", "role": "Support Surface", "textDark": true }
+        ]
       },
       {
         "id": "everything-treats-events",
@@ -908,7 +938,13 @@
         "sector": "Catering, Treats & Events",
         "accent": "#B8860B",
         "start": 312,
-        "end": 315
+        "end": 315,
+        "colors": [
+          { "name": "Celebration Gold", "hex": "#D49B1A", "role": "Primary Crest & Accent" },
+          { "name": "Rich Cocoa", "hex": "#4A2B13", "role": "Headlines & Price Cards" },
+          { "name": "Butter Cream", "hex": "#FFF8D6", "role": "Warm Event Canvas", "textDark": true },
+          { "name": "Espresso Dark", "hex": "#1F1B16", "role": "Contact Bar Text" }
+        ]
       },
       {
         "id": "eduteach",
@@ -916,7 +952,13 @@
         "sector": "Education & Learning",
         "accent": "#0D6832",
         "start": 316,
-        "end": 327
+        "end": 327,
+        "colors": [
+          { "name": "Eduteach Green", "hex": "#0D6832", "role": "Primary Brand & Footer" },
+          { "name": "Energy Orange", "hex": "#FF6A00", "role": "Accent Shapes & Icons" },
+          { "name": "Clean White", "hex": "#FFFFFF", "role": "Primary Canvas", "textDark": true },
+          { "name": "Slate Ink", "hex": "#1F2937", "role": "Editorial Body Copy" }
+        ]
       }
     ],
     "overview": "A curated Behance archive of 327 high-impact brand social media creatives crafted across 7 distinct Nigerian brands — Page Asset Management Limited, Royal Prince Meat Depot, United Wellness Pharmacy, SPB Skincare, Everything Logistics, Everything Treats & Events, and Eduteach. Each client's work is separated below exactly as organized on Behance.",
