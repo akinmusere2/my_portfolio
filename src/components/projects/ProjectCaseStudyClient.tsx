@@ -143,6 +143,7 @@ export function ProjectCaseStudyClient({
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
   const [zoomed, setZoomed] = useState(false);
   const [proofMode, setProofMode] = useState<"original" | "mono" | "grid">("original");
+  const [activeGroup, setActiveGroup] = useState<string>("all");
 
   const heroWrapRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -578,7 +579,115 @@ export function ProjectCaseStudyClient({
                 </div>
               </Reveal>
 
-              {project.gallery.length > 24 ? (
+              {project.galleryGroups && project.galleryGroups.length > 0 ? (
+                <div className="space-y-14">
+                  {/* Interactive Client Filter Tabs */}
+                  <div className="flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setActiveGroup("all");
+                        playUiSound("click");
+                      }}
+                      className={`rounded-full px-4 py-2 text-xs font-medium transition-all ${
+                        activeGroup === "all"
+                          ? "bg-accent-gradient text-white shadow-md"
+                          : "border border-[var(--border)] text-[var(--fg-muted)] hover:border-[var(--fg)] hover:text-[var(--fg)]"
+                      }`}
+                    >
+                      All Clients ({project.gallery.length})
+                    </button>
+                    {project.galleryGroups.map((group) => {
+                      const count = project.gallery.filter((g) => g.groupId === group.id).length;
+                      const isActive = activeGroup === group.id;
+                      return (
+                        <button
+                          key={group.id}
+                          type="button"
+                          onClick={() => {
+                            setActiveGroup(group.id);
+                            playUiSound("click");
+                          }}
+                          style={
+                            isActive
+                              ? { backgroundColor: group.accent, color: "#FFFFFF" }
+                              : { borderColor: `${group.accent}45` }
+                          }
+                          className={`rounded-full border px-4 py-2 text-xs font-medium transition-all hover:opacity-90 ${
+                            isActive ? "border-transparent shadow-md" : "text-[var(--fg)]"
+                          }`}
+                        >
+                          {group.title}{" "}
+                          <span className="font-mono text-[10px] opacity-75">({count})</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {/* Separated Client Brand Sections */}
+                  {project.galleryGroups
+                    .filter((group) => activeGroup === "all" || activeGroup === group.id)
+                    .map((group, gIdx) => {
+                      const groupItems = project.gallery
+                        .map((item, globalIdx) => ({ item, globalIdx }))
+                        .filter(({ item }) => item.groupId === group.id);
+                      if (groupItems.length === 0) return null;
+
+                      return (
+                        <div key={group.id} id={`client-${group.id}`} className="scroll-mt-28 space-y-5">
+                          <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border)] pb-4">
+                            <div>
+                              <span
+                                style={{ backgroundColor: `${group.accent}18`, color: group.accent }}
+                                className="inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[10px] font-semibold tracking-[0.16em] uppercase"
+                              >
+                                <span
+                                  style={{ backgroundColor: group.accent }}
+                                  className="h-1.5 w-1.5 rounded-full"
+                                />
+                                Client 0{gIdx + 1} · {group.sector}
+                              </span>
+                              <h3 className="mt-2.5 font-display text-2xl font-semibold tracking-tight md:text-3xl">
+                                {group.title}
+                              </h3>
+                            </div>
+                            <span className="font-mono text-xs tracking-wider text-[var(--fg-muted)]">
+                              {groupItems.length} {groupItems.length === 1 ? "Design" : "Designs"}
+                            </span>
+                          </div>
+
+                          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+                            {groupItems.map(({ item, globalIdx }, localIdx) => (
+                              <button
+                                key={`${item.src}-${globalIdx}`}
+                                onClick={() => {
+                                  setLightboxIdx(globalIdx);
+                                  playUiSound("open");
+                                }}
+                                onMouseEnter={() => setCursor("view", "OPEN")}
+                                onMouseLeave={resetCursor}
+                                className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--bg-subtle)] text-left"
+                              >
+                                <img
+                                  src={item.src}
+                                  alt={item.alt}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                />
+                                <span
+                                  style={{ backgroundColor: group.accent }}
+                                  className="absolute bottom-2.5 left-2.5 rounded-full px-2.5 py-0.5 font-mono text-[9px] font-medium text-white opacity-0 shadow-sm transition-opacity group-hover:opacity-100"
+                                >
+                                  #{String(localIdx + 1).padStart(2, "0")}
+                                </span>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      );
+                    })}
+                </div>
+              ) : project.gallery.length > 24 ? (
                 /* Responsive 3-column gallery grid for huge social media archives (120+ / 327+ slides) */
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
                   {project.gallery.map((item, idx) => (

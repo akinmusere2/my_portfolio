@@ -847,10 +847,10 @@
     "slug": "brand-social-media-designs",
     "index": "09",
     "title": "Brand Social Media Designs",
-    "subtitle": "High-impact financial & corporate social media campaign graphics — featuring Page Asset Management Limited.",
+    "subtitle": "327 social media campaign creatives separated across 7 distinct client brands — Page Asset Management, Royal Prince Meat Depot, United Wellness Pharmacy, SPB Skincare, Everything Logistics, Everything Treats & Events, and Eduteach.",
     "categories": ["Social Media", "Campaigns", "Marketing"],
     "year": "2026",
-    "client": "Page Asset Management Limited & Brands",
+    "client": "7 Brand Partners",
     "location": "Nigeria",
     "role": "Social Media & Campaign Designer",
     "duration": "Ongoing Series",
@@ -861,7 +861,65 @@
     "imageFit": "poster",
     "accentTone": "#F26500",
     "featured": true,
-    "overview": "A curated Behance showcase of polished brand social media communications — anchored by seasonal campaign design for Page Asset Management Limited. Every creative balances sharp product-context compositing, regulatory footer clarity, and unmistakable brand color cohesion.",
+    "galleryGroups": [
+      {
+        "id": "page-asset-management",
+        "title": "Page Asset Management Limited",
+        "sector": "Financial & Investment Management",
+        "accent": "#F26500",
+        "start": 1,
+        "end": 84
+      },
+      {
+        "id": "royal-prince-meat-depot",
+        "title": "Royal Prince Meat Depot",
+        "sector": "Fresh Meat & Retail Butchery",
+        "accent": "#E11D2A",
+        "start": 85,
+        "end": 163
+      },
+      {
+        "id": "united-wellness-pharmacy",
+        "title": "United Wellness Pharmacy",
+        "sector": "Healthcare & Pharmacy",
+        "accent": "#16A34A",
+        "start": 164,
+        "end": 256
+      },
+      {
+        "id": "spb-skincare",
+        "title": "SPB Skincare",
+        "sector": "Beauty & Skincare",
+        "accent": "#0F3D35",
+        "start": 257,
+        "end": 291
+      },
+      {
+        "id": "everything-logistics",
+        "title": "Everything Logistics",
+        "sector": "Logistics & Delivery",
+        "accent": "#DC143C",
+        "start": 292,
+        "end": 311
+      },
+      {
+        "id": "everything-treats-events",
+        "title": "Everything Treats & Events",
+        "sector": "Catering, Treats & Events",
+        "accent": "#B8860B",
+        "start": 312,
+        "end": 315
+      },
+      {
+        "id": "eduteach",
+        "title": "Eduteach",
+        "sector": "Education & Learning",
+        "accent": "#0D6832",
+        "start": 316,
+        "end": 327
+      }
+    ],
+    "overview": "A curated Behance archive of 327 high-impact brand social media creatives crafted across 7 distinct Nigerian brands — Page Asset Management Limited, Royal Prince Meat Depot, United Wellness Pharmacy, SPB Skincare, Everything Logistics, Everything Treats & Events, and Eduteach. Each client's work is separated below exactly as organized on Behance.",
     "challenge": "Financial and regulated corporate brands must publish timely, engaging social posts without sacrificing institutional credibility or cluttering the frame.",
     "solution": "Clean smartwatch perspective compositing placing the message naturally inside the screen frame, highlighted with signature brand orange and a structured contact footer bar.",
     "designProcess": [

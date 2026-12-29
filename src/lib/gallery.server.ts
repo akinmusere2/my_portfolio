@@ -23,13 +23,24 @@ export function getProjectWithDiskGallery(slug: string): Project | undefined {
 
     if (files.length === 0) return project;
 
-    const diskGallery: ProjectGalleryItem[] = files.map((file, idx) => ({
-      src: `/images/portfolio/${slug}/${file}`,
-      alt: `${project.title} — Slide ${String(idx + 1).padStart(2, "0")}`,
-      caption: `${project.title} — Presentation ${String(idx + 1).padStart(2, "0")}`,
-      aspect: "wide",
-      treatment: "normal",
-    }));
+    const diskGallery: ProjectGalleryItem[] = files.map((file, idx) => {
+      const oneBased = idx + 1;
+      const matchedGroup = project.galleryGroups?.find(
+        (g) => oneBased >= g.start && oneBased <= g.end
+      );
+      return {
+        src: `/images/portfolio/${slug}/${file}`,
+        alt: matchedGroup
+          ? `${matchedGroup.title} — Design ${String(oneBased - matchedGroup.start + 1).padStart(2, "0")}`
+          : `${project.title} — Slide ${String(oneBased).padStart(2, "0")}`,
+        caption: matchedGroup
+          ? `${matchedGroup.title} · ${matchedGroup.sector} (Slide ${String(oneBased).padStart(3, "0")})`
+          : `${project.title} — Presentation ${String(oneBased).padStart(2, "0")}`,
+        aspect: "wide",
+        treatment: "normal",
+        groupId: matchedGroup?.id,
+      };
+    });
 
     return {
       ...project,

@@ -36,6 +36,16 @@ export interface ProjectGalleryItem {
   caption: string;
   aspect?: "wide" | "square" | "portrait" | "tall";
   treatment?: "normal" | "monochrome" | "crop-left" | "crop-right" | "crop-detail";
+  groupId?: string;
+}
+
+export interface ProjectGalleryGroup {
+  id: string;
+  title: string;
+  sector: string;
+  accent: string;
+  start: number; // 1-indexed inclusive
+  end: number;   // 1-indexed inclusive
 }
 
 export interface ProjectProcessStep {
@@ -85,6 +95,7 @@ export interface Project {
   applications: string[];
   mockups: string[];
   gallery: ProjectGalleryItem[];
+  galleryGroups?: ProjectGalleryGroup[];
   results: {
     summary: string;
     metrics: ProjectResultMetric[];
