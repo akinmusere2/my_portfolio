@@ -14,8 +14,8 @@
   "availability": "Available for Freelance & Full-time",
   "experienceYears": "4+",
   "email": "akinmusere2@gmail.com",
-  "whatsapp": "+234 800 000 0000",
-  "whatsappUrl": "https://wa.me/2348000000000?text=Hello%20Ayomide%2C%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20discuss%20a%20project.",
+  "whatsapp": "+2348085629087",
+  "whatsappUrl": "https://wa.me/2348085629087?text=Hello%20Ayomide%2C%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20discuss%20a%20project.",
   "behanceUrl": "https://www.behance.net/akinmusereayomide",
   "linkedinUrl": "https://www.linkedin.com/in/akinmusere-ayomide-michael/",
   "siteUrl": "https://akinmusereayomide.vercel.app",
@@ -195,12 +195,12 @@
     { "name": "Creative Direction", "level": 91, "note": "Concept to cross-media rollout" }
   ],
   "software": [
-    { "name": "Adobe Illustrator", "category": "Vector & Marks", "level": 96, "shortCode": "Ai", "note": "Primary identity & grid engine" },
-    { "name": "Adobe Photoshop", "category": "Mockups & Imaging", "level": 95, "shortCode": "Ps", "note": "Retouching, compositing & scenes" },
-    { "name": "Figma", "category": "Systems & UI", "level": 90, "shortCode": "Fg", "note": "Collaborative decks & design systems" },
-    { "name": "CorelDRAW", "category": "Print & Signage", "level": 88, "shortCode": "Cd", "note": "Large-format & local print production" },
-    { "name": "Canva", "category": "Client Templates", "level": 94, "shortCode": "Cv", "note": "Scalable editable brand kits" },
-    { "name": "Adobe After Effects", "category": "Motion Basics", "level": 72, "shortCode": "Ae", "note": "Logo reveals & social loops" },
+    { "name": "Adobe Illustrator", "category": "Vector & Marks", "level": 96, "shortCode": "Ai", "logo": "/images/software/adobe-illustrator.svg", "note": "Primary identity & grid engine" },
+    { "name": "Adobe Photoshop", "category": "Mockups & Imaging", "level": 95, "shortCode": "Ps", "logo": "/images/software/adobe-photoshop.svg", "note": "Retouching, compositing & scenes" },
+    { "name": "Figma", "category": "Systems & UI", "level": 90, "shortCode": "Fg", "logo": "/images/software/figma.svg", "note": "Collaborative decks & design systems" },
+    { "name": "CorelDRAW", "category": "Print & Signage", "level": 88, "shortCode": "Cd", "logo": "/images/software/coreldraw.svg", "note": "Large-format & local print production" },
+    { "name": "Canva", "category": "Client Templates", "level": 94, "shortCode": "Cv", "logo": "/images/software/canva.svg", "note": "Scalable editable brand kits" },
+    { "name": "Adobe After Effects", "category": "Motion Basics", "level": 72, "shortCode": "Ae", "logo": "/images/software/after-effects.svg", "note": "Logo reveals & social loops" },
     { "name": "AI Creative Workflow", "category": "Exploration & Speed", "level": 89, "shortCode": "AI", "note": "Rapid moodboarding & concept staging" }
   ],
   "clients": [

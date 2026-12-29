@@ -138,6 +138,7 @@ export interface SoftwareItem {
   category: string;
   level: number;
   shortCode: string;
+  logo?: string;
   note: string;
 }
 

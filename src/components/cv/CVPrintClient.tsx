@@ -46,6 +46,7 @@ export function CVPrintClient() {
             <div className="space-y-1 text-left font-mono text-[11px] text-neutral-600 sm:text-right">
               <p>{siteConfig.location}</p>
               <p>{siteConfig.email}</p>
+              <p>{siteConfig.whatsapp}</p>
               <p>behance.net/akinmusereayomide</p>
               <p>linkedin.com/in/akinmusere-ayomide-michael</p>
             </div>

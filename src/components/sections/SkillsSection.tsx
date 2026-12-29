@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Sparkles } from "lucide-react";
 import { siteConfig } from "@/lib/projects";
 import { Reveal, SplitHeading } from "@/components/motion/RevealText";
 
@@ -129,15 +130,25 @@ export function SkillsSection() {
                       className="group flex h-full flex-col justify-between rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-5 shadow-sm transition-all duration-400 hover:-translate-y-1 hover:shadow-lg"
                     >
                       <div className="flex items-start justify-between gap-3">
-                        <span
-                          style={{
-                            backgroundColor: `${accent}1A`,
-                            color: accent,
-                          }}
-                          className="flex h-11 w-11 items-center justify-center rounded-xl font-display text-sm font-bold tracking-tight transition-transform duration-300 group-hover:scale-110"
-                        >
-                          {tool.shortCode}
-                        </span>
+                        {tool.logo ? (
+                          <span className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-xl border border-[var(--border)] bg-white p-1.5 shadow-sm transition-transform duration-300 group-hover:scale-110">
+                            <img
+                              src={tool.logo}
+                              alt={`${tool.name} logo`}
+                              className="h-full w-full object-contain"
+                            />
+                          </span>
+                        ) : (
+                          <span
+                            style={{
+                              backgroundColor: `${accent}1A`,
+                              color: accent,
+                            }}
+                            className="flex h-12 w-12 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-110"
+                          >
+                            <Sparkles className="h-5 w-5" />
+                          </span>
+                        )}
                         <span
                           style={{ color: accent }}
                           className="font-mono text-[11px] font-semibold tabular-nums"
