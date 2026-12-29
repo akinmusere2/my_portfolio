@@ -32,7 +32,7 @@ export async function POST(request: Request) {
     const contactRecipient = process.env.CONTACT_EMAIL || "akinmusere2@gmail.com";
 
     if (resendKey) {
-      await fetch("https://api.resend.com/emails", {
+      const resendRes = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${resendKey}`,
@@ -46,6 +46,17 @@ export async function POST(request: Request) {
           text: `Name: ${name}\nEmail: ${email}\nService: ${service || "N/A"}\nScope: ${budget || "N/A"}\n\nBrief:\n${message}`,
         }),
       });
+
+      if (!resendRes.ok) {
+        const errText = await resendRes.text().catch(() => "");
+        console.error("Resend email delivery failed:", resendRes.status, errText);
+        return NextResponse.json(
+          { error: "Email delivery failed right now. Please email akinmusere2@gmail.com directly." },
+          { status: 502 }
+        );
+      }
+    } else if (process.env.NODE_ENV === "production") {
+      console.warn("RESEND_API_KEY is not configured; contact inquiry was not emailed.");
     }
 
     return NextResponse.json({
