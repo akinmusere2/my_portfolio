@@ -12,7 +12,7 @@ import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { siteConfig } from "@/lib/projects";
-import { playTone } from "@/lib/sound";
+import { playTone, unlockAudio } from "@/lib/sound";
 import type { DesignQuote } from "@/types/portfolio";
 import { CustomCursor } from "@/components/motion/CustomCursor";
 import { Preloader } from "@/components/motion/Preloader";
@@ -145,13 +145,14 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
   }, [notify, soundEnabled]);
 
   const toggleSound = useCallback(() => {
-    setSoundEnabled((prev) => {
-      const next = !prev;
-      if (next) playTone("success", true);
-      notify(next ? "Tactile audio ON" : "Audio muted");
-      return next;
-    });
-  }, [notify]);
+    const next = !soundEnabled;
+    setSoundEnabled(next);
+    if (next) {
+      unlockAudio();
+      playTone("success", true);
+    }
+    notify(next ? "Tactile audio ON" : "Audio muted");
+  }, [notify, soundEnabled]);
 
   const setCursor = useCallback((variant: CursorVariant, label = "") => {
     setCursorVariant(variant);
