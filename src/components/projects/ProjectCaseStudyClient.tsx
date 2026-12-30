@@ -184,8 +184,7 @@ export function ProjectCaseStudyClient({
   const sections = isBrandSocial
     ? [
         { id: "overview", label: "Overview" },
-        { id: "palette", label: "Client Color Systems" },
-        { id: "gallery", label: "Applications & Gallery" },
+        { id: "gallery", label: "Client Galleries & Colors" },
         { id: "results", label: "Final Results" },
       ]
     : [
@@ -486,169 +485,94 @@ export function ProjectCaseStudyClient({
               </section>
             )}
 
-            {/* Color Palette & Typography */}
-            <section id="palette" className="scroll-mt-28 space-y-12">
-              {isBrandSocial && project.galleryGroups ? (
+            {/* Color Palette & Typography (Non-Brand-Social Projects) */}
+            {!isBrandSocial && (
+              <section id="palette" className="scroll-mt-28 space-y-12">
                 <Reveal>
-                  <p className="mb-8 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    02 / Client Color Systems (Click any swatch to copy)
+                  <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                    04 / Color Architecture (Click to Copy)
                   </p>
-                  <div className="space-y-8">
-                    {project.galleryGroups.map((group, gIdx) =>
-                      group.colors ? (
-                        <div
-                          key={group.id}
-                          className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6 md:p-7"
+                  <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+                    {project.colors.map((color) => {
+                      const isCopied = copiedHex === color.hex;
+                      return (
+                        <button
+                          key={color.hex}
+                          onClick={() => handleCopyHex(color.hex)}
+                          onMouseEnter={() => setCursor("pointer")}
+                          onMouseLeave={resetCursor}
+                          style={{ backgroundColor: color.hex }}
+                          className={`group flex h-44 flex-col justify-between rounded-2xl border border-black/10 p-5 text-left transition-transform duration-300 hover:-translate-y-1 ${
+                            color.textDark ? "text-black" : "text-white"
+                          }`}
                         >
-                          <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-                            <div className="flex items-center gap-3">
-                              <span
-                                style={{ backgroundColor: group.accent }}
-                                className="h-3 w-3 rounded-full"
-                              />
-                              <div>
-                                <h3 className="font-display text-lg font-semibold tracking-tight md:text-xl">
-                                  {group.title}
-                                </h3>
-                                <p className="font-mono text-[10px] tracking-[0.14em] uppercase text-[var(--fg-muted)]">
-                                  Brand 0{gIdx + 1} · {group.sector}
-                                </p>
-                              </div>
-                            </div>
-                            <a
-                              href={`#client-${group.id}`}
-                              onClick={() => setActiveGroup(group.id)}
-                              className="editorial-link font-mono text-[10px] tracking-[0.16em] uppercase text-[var(--fg-muted)] hover:text-[var(--fg)]"
-                            >
-                              View Designs ↓
-                            </a>
+                          <div className="flex items-center justify-between">
+                            <span className="font-mono text-[10px] uppercase tracking-wider opacity-75">
+                              {color.role}
+                            </span>
+                            {isCopied ? (
+                              <Check className="h-3.5 w-3.5" />
+                            ) : (
+                              <Copy className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-80" />
+                            )}
                           </div>
-
-                          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-                            {group.colors.map((color) => {
-                              const isCopied = copiedHex === color.hex;
-                              return (
-                                <button
-                                  key={`${group.id}-${color.hex}`}
-                                  onClick={() => handleCopyHex(color.hex)}
-                                  onMouseEnter={() => setCursor("pointer")}
-                                  onMouseLeave={resetCursor}
-                                  style={{ backgroundColor: color.hex }}
-                                  className={`group flex h-32 flex-col justify-between rounded-2xl border border-black/10 p-4 text-left transition-transform duration-300 hover:-translate-y-1 ${
-                                    color.textDark ? "text-black" : "text-white"
-                                  }`}
-                                >
-                                  <div className="flex items-center justify-between">
-                                    <span className="font-mono text-[9px] uppercase tracking-wider opacity-75">
-                                      {color.role}
-                                    </span>
-                                    {isCopied ? (
-                                      <Check className="h-3.5 w-3.5" />
-                                    ) : (
-                                      <Copy className="h-3 w-3 opacity-0 transition-opacity group-hover:opacity-80" />
-                                    )}
-                                  </div>
-                                  <div>
-                                    <p className="font-display text-sm font-semibold">{color.name}</p>
-                                    <p className="font-mono text-[11px] uppercase opacity-80">{color.hex}</p>
-                                  </div>
-                                </button>
-                              );
-                            })}
+                          <div>
+                            <p className="font-display text-base font-semibold">{color.name}</p>
+                            <p className="font-mono text-xs uppercase opacity-80">{color.hex}</p>
                           </div>
-                        </div>
-                      ) : null
-                    )}
+                        </button>
+                      );
+                    })}
                   </div>
                 </Reveal>
-              ) : (
-                <>
-                  <Reveal>
-                    <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                      04 / Color Architecture (Click to Copy)
-                    </p>
-                    <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-                      {project.colors.map((color) => {
-                        const isCopied = copiedHex === color.hex;
-                        return (
-                          <button
-                            key={color.hex}
-                            onClick={() => handleCopyHex(color.hex)}
-                            onMouseEnter={() => setCursor("pointer")}
-                            onMouseLeave={resetCursor}
-                            style={{ backgroundColor: color.hex }}
-                            className={`group flex h-44 flex-col justify-between rounded-2xl border border-black/10 p-5 text-left transition-transform duration-300 hover:-translate-y-1 ${
-                              color.textDark ? "text-black" : "text-white"
-                            }`}
-                          >
-                            <div className="flex items-center justify-between">
-                              <span className="font-mono text-[10px] uppercase tracking-wider opacity-75">
-                                {color.role}
-                              </span>
-                              {isCopied ? (
-                                <Check className="h-3.5 w-3.5" />
-                              ) : (
-                                <Copy className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-80" />
-                              )}
-                            </div>
-                            <div>
-                              <p className="font-display text-base font-semibold">{color.name}</p>
-                              <p className="font-mono text-xs uppercase opacity-80">{color.hex}</p>
-                            </div>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </Reveal>
 
-                  {/* Typography Specimen */}
-                  <Reveal delay={0.08}>
-                    <div className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 md:p-10">
-                      <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                        Typography System
-                      </p>
-                      <div className="grid grid-cols-1 gap-8 border-b border-[var(--border)] pb-8 md:grid-cols-2">
-                        <div>
-                          <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
-                            Display · {project.typography.display.name} ({project.typography.display.weights})
-                          </span>
-                          <p
-                            className={`mt-3 text-4xl leading-tight md:text-5xl ${
-                              project.typography.display.name.includes("Serif")
-                                ? "font-serif italic"
-                                : "font-display font-semibold tracking-[-0.04em]"
-                            }`}
-                          >
-                            {project.typography.display.sample}
-                          </p>
-                        </div>
-                        <div>
-                          <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
-                            Body · {project.typography.body.name} ({project.typography.body.weights})
-                          </span>
-                          <p className="mt-3 text-base leading-relaxed text-[var(--fg)]/85 md:text-lg">
-                            {project.typography.body.sample}
-                          </p>
-                          <p className="mt-4 font-mono text-xs tracking-widest text-[var(--fg-muted)]">
-                            Aa Bb Cc Dd Ee Ff Gg 0123456789
-                          </p>
-                        </div>
+                {/* Typography Specimen */}
+                <Reveal delay={0.08}>
+                  <div className="rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-7 md:p-10">
+                    <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
+                      Typography System
+                    </p>
+                    <div className="grid grid-cols-1 gap-8 border-b border-[var(--border)] pb-8 md:grid-cols-2">
+                      <div>
+                        <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
+                          Display · {project.typography.display.name} ({project.typography.display.weights})
+                        </span>
+                        <p
+                          className={`mt-3 text-4xl leading-tight md:text-5xl ${
+                            project.typography.display.name.includes("Serif")
+                              ? "font-serif italic"
+                              : "font-display font-semibold tracking-[-0.04em]"
+                          }`}
+                        >
+                          {project.typography.display.sample}
+                        </p>
                       </div>
-                      <p className="mt-5 text-sm text-[var(--fg-muted)]">
-                        {project.typography.rationale}
-                      </p>
+                      <div>
+                        <span className="font-mono text-[10px] uppercase tracking-wider text-[var(--fg-muted)]">
+                          Body · {project.typography.body.name} ({project.typography.body.weights})
+                        </span>
+                        <p className="mt-3 text-base leading-relaxed text-[var(--fg)]/85 md:text-lg">
+                          {project.typography.body.sample}
+                        </p>
+                        <p className="mt-4 font-mono text-xs tracking-widest text-[var(--fg-muted)]">
+                          Aa Bb Cc Dd Ee Ff Gg 0123456789
+                        </p>
+                      </div>
                     </div>
-                  </Reveal>
-                </>
-              )}
-            </section>
+                    <p className="mt-5 text-sm text-[var(--fg-muted)]">
+                      {project.typography.rationale}
+                    </p>
+                  </div>
+                </Reveal>
+              </section>
+            )}
 
             {/* Applications & Gallery Lightbox */}
             <section id="gallery" className="scroll-mt-28 space-y-8">
               <Reveal>
                 <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                   <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    {isBrandSocial ? "03" : "05"} / Applications &amp; Behance Gallery ({project.gallery.length}{" "}
+                    {isBrandSocial ? "02" : "05"} / {isBrandSocial ? "Client Galleries & Color Systems" : "Applications & Behance Gallery"} ({project.gallery.length}{" "}
                     {project.gallery.length === 1 ? "Image" : "Images"})
                   </p>
                   {project.gallery.length > 24 && (
@@ -745,6 +669,47 @@ export function ProjectCaseStudyClient({
                               {groupItems.length} {groupItems.length === 1 ? "Design" : "Designs"}
                             </span>
                           </div>
+
+                          {/* Brand Color System directly above this brand's images */}
+                          {group.colors && group.colors.length > 0 && (
+                            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+                              {group.colors.map((color) => {
+                                const isCopied = copiedHex === color.hex;
+                                return (
+                                  <button
+                                    key={`${group.id}-${color.hex}`}
+                                    type="button"
+                                    onClick={() => handleCopyHex(color.hex)}
+                                    onMouseEnter={() => setCursor("pointer")}
+                                    onMouseLeave={resetCursor}
+                                    style={{ backgroundColor: color.hex }}
+                                    className={`group flex h-24 flex-col justify-between rounded-2xl border border-black/10 p-3.5 text-left transition-transform duration-300 hover:-translate-y-0.5 ${
+                                      color.textDark ? "text-black" : "text-white"
+                                    }`}
+                                  >
+                                    <div className="flex items-center justify-between gap-2">
+                                      <span className="truncate font-mono text-[9px] uppercase tracking-wider opacity-75">
+                                        {color.role}
+                                      </span>
+                                      {isCopied ? (
+                                        <Check className="h-3 w-3 flex-shrink-0" />
+                                      ) : (
+                                        <Copy className="h-3 w-3 flex-shrink-0 opacity-0 transition-opacity group-hover:opacity-80" />
+                                      )}
+                                    </div>
+                                    <div>
+                                      <p className="truncate font-display text-xs font-semibold">
+                                        {color.name}
+                                      </p>
+                                      <p className="font-mono text-[10px] uppercase opacity-85">
+                                        {color.hex}
+                                      </p>
+                                    </div>
+                                  </button>
+                                );
+                              })}
+                            </div>
+                          )}
 
                           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
                             {groupItems.map(({ item, globalIdx }, localIdx) => (
@@ -864,7 +829,7 @@ export function ProjectCaseStudyClient({
               <Reveal>
                 <div className="rounded-[28px] border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-8 md:p-12">
                   <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    {isBrandSocial ? "04" : "06"} / Final Results
+                    {isBrandSocial ? "03" : "06"} / Final Results
                   </p>
                   <p className="mt-4 max-w-2xl font-serif text-2xl italic leading-snug text-[var(--fg)] md:text-3xl">
                     {project.results.summary}
