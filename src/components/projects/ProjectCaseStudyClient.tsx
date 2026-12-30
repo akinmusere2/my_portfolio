@@ -180,11 +180,20 @@ export function ProjectCaseStudyClient({
   }, [lightboxIdx, project.gallery.length]);
 
   const isBrandSocial = project.slug === "brand-social-media-designs";
+  const isSocialCollection = project.slug === "social-media-designs";
 
   const sections = isBrandSocial
     ? [
         { id: "overview", label: "Overview" },
         { id: "gallery", label: "Client Galleries & Colors" },
+        { id: "results", label: "Final Results" },
+      ]
+    : isSocialCollection
+    ? [
+        { id: "overview", label: "Overview" },
+        { id: "challenge", label: "Challenge & Solution" },
+        { id: "process", label: "Design Process" },
+        { id: "gallery", label: "Applications & Gallery" },
         { id: "results", label: "Final Results" },
       ]
     : [
@@ -485,8 +494,8 @@ export function ProjectCaseStudyClient({
               </section>
             )}
 
-            {/* Color Palette & Typography (Non-Brand-Social Projects) */}
-            {!isBrandSocial && (
+            {/* Color Palette & Typography (Brand Identity Projects Only) */}
+            {!isBrandSocial && !isSocialCollection && (
               <section id="palette" className="scroll-mt-28 space-y-12">
                 <Reveal>
                   <p className="mb-6 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
@@ -572,7 +581,7 @@ export function ProjectCaseStudyClient({
               <Reveal>
                 <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                   <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    {isBrandSocial ? "02" : "05"} / {isBrandSocial ? "Client Galleries & Color Systems" : "Applications & Behance Gallery"} ({project.gallery.length}{" "}
+                    {isBrandSocial ? "02" : isSocialCollection ? "04" : "05"} / {isBrandSocial ? "Client Galleries & Color Systems" : "Applications & Behance Gallery"} ({project.gallery.length}{" "}
                     {project.gallery.length === 1 ? "Image" : "Images"})
                   </p>
                   {project.gallery.length > 24 && (
@@ -829,7 +838,7 @@ export function ProjectCaseStudyClient({
               <Reveal>
                 <div className="rounded-[28px] border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-8 md:p-12">
                   <p className="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--fg-muted)]">
-                    {isBrandSocial ? "03" : "06"} / Final Results
+                    {isBrandSocial ? "03" : isSocialCollection ? "05" : "06"} / Final Results
                   </p>
                   <p className="mt-4 max-w-2xl font-serif text-2xl italic leading-snug text-[var(--fg)] md:text-3xl">
                     {project.results.summary}
